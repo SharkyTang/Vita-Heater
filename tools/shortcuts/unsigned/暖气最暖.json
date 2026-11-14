@@ -1,0 +1,91 @@
+{
+  "WFWorkflowName": "暖气最暖",
+  "WFWorkflowClientVersion": "4711",
+  "WFWorkflowMinimumClientVersion": 900,
+  "WFWorkflowMinimumClientVersionString": "900",
+  "WFWorkflowIcon": {
+    "WFWorkflowIconStartColor": 4282601983,
+    "WFWorkflowIconGlyphNumber": 59511
+  },
+  "WFWorkflowActions": [
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "warmest",
+        "UUID": "C3BC0B57-5658-5573-A7AB-F9BD0B8E35BB"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.runworkflow",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "C3BC0B57-5658-5573-A7AB-F9BD0B8E35BB",
+            "OutputName": "Result"
+          }
+        },
+        "WFWorkflow": {
+          "workflowName": "暖气语音入口",
+          "isSelf": false
+        },
+        "WFWorkflowName": "暖气语音入口",
+        "UUID": "993AD08D-E9B4-55E2-A280-792651E94F0A"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.speaktext",
+      "WFWorkflowActionParameters": {
+        "WFText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "993AD08D-E9B4-55E2-A280-792651E94F0A",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "WFSpeakTextWait": true,
+        "WFSpeakTextLanguage": "zh-CN",
+        "WFSpeakTextRate": 0.5,
+        "UUID": "EBDC4D87-AE86-5C90-AA0F-67FD875E4D93"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "993AD08D-E9B4-55E2-A280-792651E94F0A",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "DD4DA556-FD81-58C6-8FC7-26A231F4A98B"
+      }
+    }
+  ],
+  "WFWorkflowImportQuestions": [],
+  "WFWorkflowTypes": [],
+  "WFQuickActionSurfaces": [],
+  "WFWorkflowHasShortcutInputVariables": false,
+  "WFWorkflowInputContentItemClasses": [
+    "WFStringContentItem"
+  ],
+  "WFWorkflowOutputContentItemClasses": [
+    "WFStringContentItem"
+  ],
+  "WFWorkflowHasOutputFallback": false
+}

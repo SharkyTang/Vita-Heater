@@ -1,0 +1,4 @@
+# Signed Apple shortcut packages must remain byte-for-byte unchanged.
+*.shortcut -text
+*.jpg -text
+*.bin -text

@@ -1,0 +1,38 @@
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=cancelled calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.9375 age_ms=4298
+PWM_READBACK gpio=25 commanded_us=1500 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=5F0155007FFF0C102F crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2199 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=cancelled calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.9375 age_ms=4300
+PWM_READBACK gpio=25 commanded_us=1500 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=5F0155007FFF0C102F crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2196 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=cancelled calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.9375 age_ms=4298
+PWM_READBACK gpio=25 commanded_us=1500 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=5F0155007FFF0C102F crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2199 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=cancelled calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.8750 age_ms=4300
+PWM_READBACK gpio=25 commanded_us=1500 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=5E0155007FFF0C106C crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2196 wifi_status=3
+BOOT 10_Button_Controller-20261113-v5 PWM OFF calibrated=no release=0 press=0; no startup motion
+AP ESP32-Servo http://192.168.4.1/ ; only AP accepts HTTP. Sensor GPIO26.
+WiFi scan count=125 selected_present=yes fallback=yes enterprise=no
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=down Blynk=down DS18B20 rom=285DC2090003245F valid=no error=awaiting_conversion
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=none crc=0 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2213 wifi_status=6
+WiFi connected; NTP requested.
+BLYNK connected TLS; new session; V1/V5 cleared; no sync; no movement.
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.8125 age_ms=4263
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=5D0155007FFF0C10A9 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2198 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.7500 age_ms=4306
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=5C0155007FFF0C10EA crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2203 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.6875 age_ms=4306
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=5B0155007FFF0C103A crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2197 wifi_status=3
+LOCAL op=jog result=accepted pulse_us=1000 PWM=OFF GPIO25_hz=0 duty=0 (register readback, not measured waveform)
+BOOT 10_Button_Controller-20261113-v5 PWM OFF calibrated=no release=0 press=0; no startup motion
+AP ESP32-Servo http://192.168.4.1/ ; only AP accepts HTTP. Sensor GPIO26.
+WiFi scan count=128 selected_present=yes fallback=yes enterprise=no
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=down Blynk=down DS18B20 rom=285DC2090003245F valid=no error=awaiting_conversion
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=none crc=0 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2155 wifi_status=6
+WiFi connected; NTP requested.
+BLYNK connected TLS; new session; V1/V5 cleared; no sync; no movement.

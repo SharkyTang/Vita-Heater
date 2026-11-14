@@ -1,0 +1,11 @@
+BLYNK connected TLS; nec; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no mov; V1/V5 cleared; no sync; no movement.
+STATUS version=10_Button_Controller-20261113-v2 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR lastROM=285DC2090003245F lastRaw=4F0155007FFF0C107B crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=19943 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v2 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR lastROM=285DC2090003245F lastRaw=4F0155007FFF0C107B crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=19943 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v2 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR lastROM=285DC2090003245F lastRaw=4F0155007FFF0C107B crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=19916 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v2 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR lastROM=285DC2090003245F lastRaw=4F0155007FFF0C107B crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=19915 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v2 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR lastROM=285DC2090003245F lastRaw=4F0155007FFF0C107B crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=19947 wifi_status=3

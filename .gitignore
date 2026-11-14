@@ -1,0 +1,13 @@
+# Credentials and local-only diagnostics
+**/network_secrets.h
+**/blynk_secrets.h
+**/ap_secrets.h
+work/
+# This original screenshot includes a partial device-token prefix.
+/outputs/evidence/blynk-v9-batch.jpg
+# Generated build products and editor metadata
+**/.DS_Store
+**/__pycache__/
+*.py[cod]
+.pio/
+.vscode/

@@ -1,0 +1,63 @@
+{
+  "utc_recorded": "2026-11-13T14:50:31.578848+00:00",
+  "version": "13_Temperature_Controller-20261113-v10",
+  "uploaded": true,
+  "flash_hash_verified": true,
+  "power": "Mac USB",
+  "automatic_actuation_available": false,
+  "root_real_motion_requests_sent": 0,
+  "preview_test": {
+    "settings": {
+      "alert_c10": 220,
+      "alert_minutes": 1,
+      "boost_c10": 220,
+      "boost_minutes": 1,
+      "press_count": 4,
+      "cooldown_minutes": 30,
+      "mode": "preview"
+    },
+    "first_fired_sample": {
+      "status": "STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4304",
+      "health": "HEALTH uptime_ms=344274 free_heap=137388 min_heap=97136 reset_reason=1",
+      "temperature_control": "TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked",
+      "calibration": "CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200",
+      "pwm": "PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)"
+    },
+    "notification_user_confirmed_received": true
+  },
+  "separate_action": {
+    "source": "User confirmed clicking 按一下",
+    "pwm_on_sample": {
+      "status": "STATUS version=13_Temperature_Controller-20261113-v10 pwm=ON phase=settling calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.8125 age_ms=4598",
+      "health": "HEALTH uptime_ms=369569 free_heap=135096 min_heap=97136 reset_reason=1",
+      "temperature_control": "TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked",
+      "calibration": "CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200",
+      "pwm": "PWM_READBACK gpio=25 commanded_us=1000 hz=50 duty=3277 (register only)"
+    },
+    "completed_log_observed": true,
+    "physical_return_independently_verified": false,
+    "not_an_automatic_or_siri_acceptance_test": true
+  },
+  "restored_defaults_user_confirmed": true,
+  "last_complete_sample": {
+    "status": "STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4536",
+    "health": "HEALTH uptime_ms=754624 free_heap=137200 min_heap=97064 reset_reason=1",
+    "temperature_control": "TEMP_CONTROL mode=off preview_count=1 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked",
+    "calibration": "CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200",
+    "pwm": "PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)"
+  },
+  "observation_uptime_ms": {
+    "first": 134238,
+    "last": 754624,
+    "strictly_increasing": true
+  },
+  "no_reset_observed_within_monitor_windows": true,
+  "monitor_closed": true,
+  "pending": [
+    "four real unloaded cycles",
+    "heater-loaded test",
+    "Siri real press/warmest/cancel",
+    "long-term power",
+    "actual automatic actuation commissioning"
+  ]
+}

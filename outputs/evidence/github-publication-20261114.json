@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-14",
+  "repository": "SharkyTang/Vita-Heater",
+  "visibility_observed": "private",
+  "staged_file_count": 524,
+  "staged_bytes": 4982179,
+  "private_configuration_files_excluded": true,
+  "private_values_and_encodings_absent_from_staged_blobs": true,
+  "original_partial_token_screenshot_excluded": true,
+  "original_outputs_preserved_in_ignored_local_backup": true,
+  "historical_manifest_scope_documented": true,
+  "firmware_publication_manifest_uses_git_index_bytes": true,
+  "firmware_files_in_publication_manifest": 413,
+  "public_signed_shortcuts_verified": 5,
+  "current_documentation_links_checked": true,
+  "automatic_press_remains_locked": true,
+  "physical_actions_sent": 0,
+  "device_uploaded_this_publication": false,
+  "host_tests_passed": true,
+  "esp32_compile_passed": true
+}

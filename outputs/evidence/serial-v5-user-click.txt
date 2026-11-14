@@ -1,0 +1,33 @@
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4304
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2192 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4304
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2198 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4304
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2199 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4304
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2204 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4305
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2196 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4304
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2197 wifi_status=3
+LOCAL op=jog result=accepted pulse_us=1500 PWM=OFF GPIO25_hz=0 duty=0 (register readback, not measured waveform)
+STATUS version=10_Button_Controller-20261113-v5 pwm=ON phase=calibrating calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4304
+PWM_READBACK gpio=25 commanded_us=1500 hz=50 duty=4915 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2099 wifi_status=3
+LOCAL op=jog result=accepted pulse_us=1500 PWM=ON GPIO25_hz=50 duty=4915 (register readback, not measured waveform)
+STATUS version=10_Button_Controller-20261113-v5 pwm=ON phase=calibrating calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4306
+PWM_READBACK gpio=25 commanded_us=1500 hz=50 duty=4915 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2117 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v5 pwm=ON phase=calibrating calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=4306
+PWM_READBACK gpio=25 commanded_us=1500 hz=50 duty=4915 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2095 wifi_status=3
+LOCAL op=jog result=accepted pulse_us=1500 PWM=ON GPIO25_hz=50 duty=4915 (register readback, not measured waveform)
+STATUS version=10_Button_Controller-20261113-v5 pwm=ON phase=calibrating calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.3750 age_ms=5452
+PWM_READBACK gpio=25 commanded_us=1685 hz=50 duty=5521 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=560155007FFF0C1046 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=80496 wifi_status=3

@@ -1,0 +1,91 @@
+Publication source check only; no upload or physical action.
+control: 364 checks passed
+batch control: 1099 checks passed
+confirmed profile: 246 checks passed
+request envelope checks passed (duplicate, stale, saturation, rollover)
+voice command: 926 checks passed; strict legacy/operations/identity/expiry/bounds/no-allocation parser
+temperature rules: 521 checks passed; storage/episodes/freshness/modes/cooldown/no-catch-up/rollover
+integration: 5 scenarios passed; single compatibility, concurrent single/batch ownership (16 races), four local cycles beyond 15s envelope, PWM-off busy intervals, cross-source cancellation and no queued remainder
+temperature policy: 4341 checks passed (2234 unchanged default checks)
+cloud buffer: 72 checks passed; V3 complete=214, fault=317, V6 max receipt=185, V5 inbound=166 bytes including parameter overhead
+main flow: 209 checks passed; actual firmware manual/request/motor functions with simulated GPIO and clock
+temperature settings flow: 193 checks passed; actual parse/save/readback/load handlers with simulated WebServer and 20-byte Preferences
+ok - load and polling only read; no startup or lifecycle movements
+ok - initial commands discarded until state arrives
+ok - uncalibrated normal press disabled but calibration available
+ok - explicit press includes unique session request and never auto retries
+ok - simultaneous clicks discard extra intent without a queue
+ok - busy and cooldown refuse presses
+ok - cancel is manual and remains available during return
+ok - pulse starts empty and invalid or out of range cannot move
+ok - marking requires calibration at settled position
+ok - save requires current two-point marks, distinct points and PWM stopped
+ok - action error leaves no queued command and only queries state
+ok - offline poll disables all movement until new state
+ok - different session permanently expires page
+ok - 403 cannot allow a fresh action
+ok - mismatched request cannot be called completed
+ok - only matched completed is described as this request completed
+ok - older poll cannot roll back action state
+ok - fault and invalid temperature are explicit
+ok - expired local state only reads without sending or retrying actions
+ok - missing device time refuses actions and expiry wraps uint32
+ok - press point requires this calibration round release point
+ok - cooldown disables input and all jog buttons without sending
+ok - typing alone never moves and invalid values have a visible explanation
+ok - polling cannot erase an action failure while uncalibrated
+ok - stale full and invalid failures use helpful Chinese descriptions
+ok - accepted jog notice survives state polling and explains 15 second lease
+ok - calibration expiry transition explains return without renewing or erasing action notice
+ok - manual cancellation is not described as a 15 second expiry
+ok - constant calibration hints include conversion and small visible movement
+ok - brownout reason is displayed separately without creating an action
+ok - ordinary startup reasons stay in calibration diagnostics
+ok - reset display uses device text and does not assume a single fault cause
+ok - boot rendering preserves offline status and notice
+ok - new boot reason can be seen while old session remains expired
+ok - missing or malformed diagnostic fields never invent a cause or uptime
+ok - saved calibration is readable at first load without sending an action
+ok - saved calibration notice never overwrites a later action error
+ok - saved notice requires valid device calibration values
+ok - warmest button exists and first load never starts a batch
+ok - explicit warmest sends exactly one identified request and never queues clicks
+ok - warmest shares uncalibrated busy cooling PWM and fault gates
+ok - intermission blocks new actions with PWM off but allows manual cancellation
+ok - batch progress renders zero through four from device state without scheduling presses
+ok - cancelled partial batch shows completed count without claiming all four finished
+ok - invalid batch counts and ordinary single cycles never invent four-cycle progress
+ok - failed warmest transport only queries state and never restarts the batch
+ok - warmest rejection and recovery do not queue a later batch
+ok - offline or expired sessions cannot send warmest even if a click is emitted
+ok - expired warmest envelope only refreshes state and needs another manual click
+ok - batch completion requires matching receipt and never proves heater setting
+ok - historical batch count is hidden in calibration and idle phases
+ok - legacy states hide temperature settings without breaking manual controls
+ok - temperature settings first load and polling only read and show off defaults
+ok - editing valid temperature settings makes a draft without sending a request
+ok - explicit temperature save sends only validated c10 minute count and mode fields
+ok - dirty drafts survive polling while live trial status keeps updating
+ok - successful settings save resumes syncing server settings
+ok - temperature thresholds reject out of range blank exponents and extra precision
+ok - minute count and cooldown integer bounds are enforced before POST
+ok - all settings numeric boundary values and tenths save correctly
+ok - preview cannot choose on when actuation is unavailable even with forged DOM value
+ok - on option is offered only with explicit server actuation availability
+ok - preview status and repeated plans never generate motion or save requests
+ok - busy PWM cooling calibration and fault disable saving temperature settings
+ok - backend settings rejection preserves draft and error and never retries
+ok - settings network failure only queries and keeps draft without resending
+ok - settings receipt mismatch cannot clear dirty draft or claim saved
+ok - old settings page is disabled after session changes and cannot save
+ok - stale settings click only refreshes and requires another explicit save
+ok - fresh page displays reboot-off mode while retaining supplied saved parameters
+ok - malformed temperature settings fail closed without disabling existing manual press
+ok - pending save serializes all actions without queuing or changing to a motion request
+ok - uncalibrated controller can explicitly save off or preview without requesting movement
+ok - future available on mode is not described as preview after accepted save
+ok - invalid_settings rejection explains configuration ranges rather than servo pulse
+ok - commissioning_required explains Mac preview restriction without retrying on
+ok - storage_error retains dirty draft and reports unchanged effective configuration without retry
+77/77 embedded page behavior tests passed
+All offline checks passed. No device or cloud actions were sent.

@@ -1,0 +1,22 @@
+{
+  "v2": {
+    "status": 200,
+    "value": "21.38"
+  },
+  "v3": {
+    "status": 200,
+    "value": "待命 · 未保存校准 · 测量年龄 0 秒"
+  },
+  "v4": {
+    "status": 200,
+    "value": "895FA8AF8131CE67-1"
+  },
+  "v6": {
+    "status": 200,
+    "value": "{\"session\":\"\",\"request\":\"\",\"result\":\"idle\"}"
+  },
+  "v7": {
+    "status": 200,
+    "value": "1794560923"
+  }
+}

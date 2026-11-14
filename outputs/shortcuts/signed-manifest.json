@@ -1,0 +1,27 @@
+{
+  "暖气停止本次动作.shortcut": {
+    "unsigned_sha256": "d6dc8d065f4f723aa6b8c5e8089d96fe7f012beb80a4526206a432f4e31f3e79",
+    "signed_sha256": "ada57ec8c03fcf85aa47646d1a65027bda39981799355b30983cd8468f6d0247",
+    "actions": 4
+  },
+  "暖气按一下.shortcut": {
+    "unsigned_sha256": "2468dcfbf05c8b39bd721324696f7885393c30de96ca1b66f65457f7b8128e10",
+    "signed_sha256": "e08319fb2c901ad68ce9d8272f188540f37046da1280834e7630b782bb3aff16",
+    "actions": 4
+  },
+  "暖气最暖.shortcut": {
+    "unsigned_sha256": "cdf4a1435b69edea1f4fcb93fbc6419f3acdfb00ae25e55806570e3012a8215b",
+    "signed_sha256": "a3202e20f236967e47b4482b5aa54281ea0d272f2cfb72937aa9357552dbdd6d",
+    "actions": 4
+  },
+  "暖气语音入口.shortcut": {
+    "unsigned_sha256": "97d80894a9e446bf9baaed9fe4aed17f6f1f2d1cd5c84d9d959a1ba7f3a2c211",
+    "signed_sha256": "3c43e8bda8d60098cea3e9ed90b0e7928814b85607d14dd2c294eac87179f7e7",
+    "actions": 175
+  },
+  "查询室温.shortcut": {
+    "unsigned_sha256": "2ee977c5a8755741073875ff4785b129d7e4a119b901fa0c92f08ba0e1a9d0bb",
+    "signed_sha256": "2350f5a1d73ef1f4e53c1ee71ce812f6a26a5185b4d8f489ab71419b96431e73",
+    "actions": 4
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "is.workflow.actions.showresult": [
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/Haiku.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.showresult",
+        "WFWorkflowActionParameters": {
+          "Text": {
+            "Value": {
+              "string": "￼",
+              "attachmentsByRange": {
+                "{0, 1}": {
+                  "OutputUUID": "AAEBC39A-8EA8-4007-932B-7B60BA804E7D",
+                  "Type": "ActionOutput",
+                  "OutputName": "Response"
+                }
+              }
+            },
+            "WFSerializationType": "WFTextTokenString"
+          }
+        }
+      }
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/SummarizePDF.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.showresult",
+        "WFWorkflowActionParameters": {
+          "Text": {
+            "Value": {
+              "string": "￼",
+              "attachmentsByRange": {
+                "{0, 1}": {
+                  "OutputUUID": "09B5964F-CBB7-429E-B6D3-3BE92C08E3FF",
+                  "Type": "ActionOutput",
+                  "OutputName": "Summarize Text"
+                }
+              }
+            },
+            "WFSerializationType": "WFTextTokenString"
+          }
+        }
+      }
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/GetStartedWithModels.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.showresult",
+        "WFWorkflowActionParameters": {
+          "Text": {
+            "Value": {
+              "string": "￼",
+              "attachmentsByRange": {
+                "{0, 1}": {
+                  "OutputUUID": "7FCB58C0-40A0-4226-8E80-C28D2C85A664",
+                  "Type": "ActionOutput",
+                  "OutputName": "Response"
+                }
+              }
+            },
+            "WFSerializationType": "WFTextTokenString"
+          }
+        }
+      }
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/GetStartedWithModels.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.showresult",
+        "WFWorkflowActionParameters": {
+          "Text": {
+            "Value": {
+              "string": "￼",
+              "attachmentsByRange": {
+                "{0, 1}": {
+                  "OutputUUID": "2A985A84-EDBE-4129-8B9A-0E025C7356ED",
+                  "Type": "ActionOutput",
+                  "OutputName": "Response"
+                }
+              }
+            },
+            "WFSerializationType": "WFTextTokenString"
+          }
+        }
+      }
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/GetStartedWithModels.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.showresult",
+        "WFWorkflowActionParameters": {
+          "Text": {
+            "Value": {
+              "string": "The diameter of Earth is ￼ km 🌎",
+              "attachmentsByRange": {
+                "{25, 1}": {
+                  "OutputUUID": "E5B6563F-0A18-4A51-B7A4-A87F7790BF0F",
+                  "Type": "ActionOutput",
+                  "OutputName": "Dictionary Value"
+                }
+              }
+            },
+            "WFSerializationType": "WFTextTokenString"
+          }
+        }
+      }
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/DocumentReview.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.showresult",
+        "WFWorkflowActionParameters": {
+          "Text": {
+            "Value": {
+              "string": "￼",
+              "attachmentsByRange": {
+                "{0, 1}": {
+                  "OutputUUID": "84D2B952-A403-4AB1-A27E-5E87DF5FFA2D",
+                  "Type": "ActionOutput",
+                  "OutputName": "Response"
+                }
+              }
+            },
+            "WFSerializationType": "WFTextTokenString"
+          }
+        }
+      }
+    }
+  ],
+  "is.workflow.actions.getvalueforkey": [
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/GetStartedWithModels.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+        "WFWorkflowActionParameters": {
+          "WFInput": {
+            "Value": {
+              "OutputUUID": "B068AF27-3FD8-4FAF-85BB-9FB8E792D4A5",
+              "Type": "ActionOutput",
+              "OutputName": "Response"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          },
+          "UUID": "E5B6563F-0A18-4A51-B7A4-A87F7790BF0F",
+          "WFDictionaryKey": "Earth"
+        }
+      }
+    }
+  ],
+  "is.workflow.actions.repeat.count": [
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/DocumentReview.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.repeat.count",
+        "WFWorkflowActionParameters": {
+          "WFRepeatCount": 2.0,
+          "GroupingIdentifier": "C53DD091-5266-4AA9-A1D0-ACFDE9081EAC",
+          "WFControlFlowMode": 0
+        }
+      }
+    },
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/DocumentReview.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.repeat.count",
+        "WFWorkflowActionParameters": {
+          "UUID": "7AB014AA-A9E7-43C8-B0B7-66037FBB9000",
+          "GroupingIdentifier": "C53DD091-5266-4AA9-A1D0-ACFDE9081EAC",
+          "WFControlFlowMode": 2
+        }
+      }
+    }
+  ],
+  "is.workflow.actions.url": [
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/DocumentReview.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.url",
+        "WFWorkflowActionParameters": {
+          "WFURLActionURL": {
+            "Value": {
+              "Type": "Ask"
+            },
+            "WFSerializationType": "WFTextTokenAttachment"
+          },
+          "UUID": "A7300A3A-6945-43C3-86F4-527B40BC685C"
+        }
+      }
+    }
+  ],
+  "is.workflow.actions.downloadurl": [
+    {
+      "source": "/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/A/Resources/Gallery.bundle/Contents/Resources/DocumentReview.wflow",
+      "action": {
+        "WFWorkflowActionIdentifier": "is.workflow.actions.downloadurl",
+        "WFWorkflowActionParameters": {
+          "WFURL": {
+            "Value": {
+              "string": "￼",
+              "attachmentsByRange": {
+                "{0, 1}": {
+                  "OutputUUID": "A7300A3A-6945-43C3-86F4-527B40BC685C",
+                  "Type": "ActionOutput",
+                  "OutputName": "URL"
+                }
+              }
+            },
+            "WFSerializationType": "WFTextTokenString"
+          },
+          "UUID": "782C141D-6117-4024-8C65-7EEAE99B03B1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4306
+HEALTH uptime_ms=399353 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4306
+HEALTH uptime_ms=404355 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4306
+HEALTH uptime_ms=409357 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4306
+HEALTH uptime_ms=414359 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=419361 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4306
+HEALTH uptime_ms=424363 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=429365 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4306
+HEALTH uptime_ms=434367 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=439369 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4306
+HEALTH uptime_ms=444371 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=449373 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=454375 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=459377 free_heap=144792 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=464379 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=469381 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=474383 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=479385 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=484387 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=489389 free_heap=144796 min_heap=128048 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=494391 free_heap=142056 min_heap=124152 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4304
+HEALTH uptime_ms=499392 free_heap=140704 min_heap=108392 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=504394 free_heap=138412 min_heap=108392 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4304
+HEALTH uptime_ms=509394 free_heap=139404 min_heap=108392 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=514395 free_heap=138884 min_heap=108392 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=519396 free_heap=138096 min_heap=108392 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4306
+HEALTH uptime_ms=524398 free_heap=137840 min_heap=108392 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4304
+HEALTH uptime_ms=529398 free_heap=137832 min_heap=108392 reset_reason=1
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+BOOT_DIAG version=10_Button_Controller-20261113-v6 idf=v5.5.5 reset_reason=9 reset_label=系统记录为欠压复位 rom_cpu0=0x3 rom_cpu1=0xE uptime_ms=518
+BOOT 10_Button_Controller-20261113-v6 PWM OFF calibrated=no release=0 press=0; no startup motion
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=down Blynk=down DS18B20 rom=285DC2090003245F valid=no error=awaiting_conversion
+HEALTH uptime_ms=4255 free_heap=192852 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4262
+HEALTH uptime_ms=9256 free_heap=185960 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4301
+HEALTH uptime_ms=14256 free_heap=186528 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4303
+HEALTH uptime_ms=19257 free_heap=186700 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4303
+HEALTH uptime_ms=24259 free_heap=186700 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4303
+HEALTH uptime_ms=29261 free_heap=186700 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4303
+HEALTH uptime_ms=34263 free_heap=187508 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4303
+HEALTH uptime_ms=39265 free_heap=187412 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4303
+HEALTH uptime_ms=44267 free_heap=187184 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4303
+HEALTH uptime_ms=49269 free_heap=187520 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4303
+HEALTH uptime_ms=54271 free_heap=187424 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=down DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4303
+HEALTH uptime_ms=59273 free_heap=187424 min_heap=179384 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=10_Button_Controller-20261113-v6 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4303
+HEALTH uptime_ms=64275 free_heap=141044 min_heap=124296 reset_reason=9
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)

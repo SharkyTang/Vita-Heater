@@ -1,0 +1,40 @@
+{
+  "status": "static structure passed; editor/runtime review still required",
+  "action_counts": {
+    "is.workflow.actions.gettext": 22,
+    "is.workflow.actions.setvariable": 24,
+    "is.workflow.actions.getvariable": 1,
+    "is.workflow.actions.conditional": 72,
+    "is.workflow.actions.output": 26,
+    "is.workflow.actions.detect.date": 1,
+    "is.workflow.actions.downloadurl": 4,
+    "is.workflow.actions.detect.dictionary": 4,
+    "is.workflow.actions.getvalueforkey": 9,
+    "is.workflow.actions.gettimebetweendates": 2,
+    "is.workflow.actions.round": 3,
+    "is.workflow.actions.math": 6,
+    "is.workflow.actions.number.random": 1,
+    "is.workflow.actions.urlencode": 1,
+    "is.workflow.actions.repeat.count": 2,
+    "is.workflow.actions.delay": 1,
+    "is.workflow.actions.runworkflow": 4,
+    "is.workflow.actions.speaktext": 4
+  },
+  "compatibility_assumptions": {
+    "dictionary": "Official bundled Gallery GetStartedWithModels.wflow",
+    "dynamic": [
+      "gettimebetweendates",
+      "delay"
+    ],
+    "legacy_if": "ContentKit labels confirm equal=4, not=5, less=0, greater=2, no-value=101 (unary)",
+    "run_workflow": "Modern name picker plus legacy WFWorkflowName; confirm helper resolves",
+    "import_question": "Text key and ActionIndex 0; corrected after native Setup ignored Prompt"
+  },
+  "network": {
+    "writes_per_command_run": 1,
+    "polls_max": 25,
+    "wait_seconds_per_poll": 2,
+    "http_errors": "native termination; no retry",
+    "strict_50_second_wall_clock_limit": false
+  }
+}

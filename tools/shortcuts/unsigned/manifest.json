@@ -1,0 +1,1373 @@
+{
+  "helper": "暖气语音入口",
+  "credential": "placeholder only; never sign a filled copy",
+  "shortcuts": [
+    {
+      "name": "暖气语音入口",
+      "file": "暖气语音入口.shortcut",
+      "action_count": 175,
+      "tree": [
+        {
+          "index": 0,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 1,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 2,
+          "id": "is.workflow.actions.getvariable",
+          "nesting": []
+        },
+        {
+          "index": 3,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 4,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 5,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 6,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 7,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 8,
+          "id": "is.workflow.actions.gettext",
+          "nesting": [
+            "if:6F556A10-71DC-526F-91E3-DC6CBEA03999"
+          ]
+        },
+        {
+          "index": 9,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "if:6F556A10-71DC-526F-91E3-DC6CBEA03999"
+          ]
+        },
+        {
+          "index": 10,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 11,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 12,
+          "id": "is.workflow.actions.gettext",
+          "nesting": [
+            "if:03E1EB11-96CC-5D8B-BAE3-5E53FD6821A4"
+          ]
+        },
+        {
+          "index": 13,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "if:03E1EB11-96CC-5D8B-BAE3-5E53FD6821A4"
+          ]
+        },
+        {
+          "index": 14,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 15,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 16,
+          "id": "is.workflow.actions.gettext",
+          "nesting": [
+            "if:DFFD4892-2FE5-5C8A-AA78-4BDCEE8459D0"
+          ]
+        },
+        {
+          "index": 17,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "if:DFFD4892-2FE5-5C8A-AA78-4BDCEE8459D0"
+          ]
+        },
+        {
+          "index": 18,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 19,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 20,
+          "id": "is.workflow.actions.gettext",
+          "nesting": [
+            "if:CE07FE95-E028-5542-9EBA-DA4C0B75BDBA"
+          ]
+        },
+        {
+          "index": 21,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "if:CE07FE95-E028-5542-9EBA-DA4C0B75BDBA"
+          ]
+        },
+        {
+          "index": 22,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 23,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 24,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:B88B6ACF-B7B2-59BB-A8B8-1ADECC5E8C28"
+          ]
+        },
+        {
+          "index": 25,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 26,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 27,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:AA195C0F-5897-5589-8C04-17B6EF1A91C8"
+          ]
+        },
+        {
+          "index": 28,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 29,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 30,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:4380A49B-340B-567F-9AB2-39D384D28325"
+          ]
+        },
+        {
+          "index": 31,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 32,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 33,
+          "id": "is.workflow.actions.detect.date",
+          "nesting": []
+        },
+        {
+          "index": 34,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 35,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 36,
+          "id": "is.workflow.actions.downloadurl",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 37,
+          "id": "is.workflow.actions.detect.dictionary",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 38,
+          "id": "is.workflow.actions.getvalueforkey",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 39,
+          "id": "is.workflow.actions.gettext",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 40,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 41,
+          "id": "is.workflow.actions.getvalueforkey",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 42,
+          "id": "is.workflow.actions.gettext",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 43,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 44,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 45,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419",
+            "if:6AE5F0E1-2E44-55CA-8166-FDEF322E9433"
+          ]
+        },
+        {
+          "index": 46,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 47,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 48,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419",
+            "if:8BC392AD-66B3-5118-9FAF-3B86A01FCEC1"
+          ]
+        },
+        {
+          "index": 49,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 50,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 51,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419",
+            "if:727BB990-A607-5C9C-9492-FBDD9600EA87"
+          ]
+        },
+        {
+          "index": 52,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 53,
+          "id": "is.workflow.actions.gettimebetweendates",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 54,
+          "id": "is.workflow.actions.round",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 55,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 56,
+          "id": "is.workflow.actions.math",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 57,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 58,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 59,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419",
+            "if:7438C6AE-8D3E-59C0-83E1-A0D9F1AF96DE"
+          ]
+        },
+        {
+          "index": 60,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 61,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 62,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419",
+            "if:5B0BBEC1-21C8-5E46-98B8-B35651D480FD"
+          ]
+        },
+        {
+          "index": 63,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 64,
+          "id": "is.workflow.actions.math",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 65,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 66,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 67,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419",
+            "if:3AD21103-11B8-5C46-910E-F192CCD4C9BD"
+          ]
+        },
+        {
+          "index": 68,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 69,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 70,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419",
+            "if:E4AEB40F-E34B-5E53-8D14-62949FFA8E94"
+          ]
+        },
+        {
+          "index": 71,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 72,
+          "id": "is.workflow.actions.round",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 73,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:09675DCB-27F6-5830-9AB0-F8BCEFDF0419"
+          ]
+        },
+        {
+          "index": 74,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 75,
+          "id": "is.workflow.actions.downloadurl",
+          "nesting": []
+        },
+        {
+          "index": 76,
+          "id": "is.workflow.actions.detect.dictionary",
+          "nesting": []
+        },
+        {
+          "index": 77,
+          "id": "is.workflow.actions.getvalueforkey",
+          "nesting": []
+        },
+        {
+          "index": 78,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 79,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 80,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 81,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:9316975D-8D1C-575A-8DD8-22778106F2BC"
+          ]
+        },
+        {
+          "index": 82,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 83,
+          "id": "is.workflow.actions.number.random",
+          "nesting": []
+        },
+        {
+          "index": 84,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 85,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 86,
+          "id": "is.workflow.actions.gettimebetweendates",
+          "nesting": []
+        },
+        {
+          "index": 87,
+          "id": "is.workflow.actions.round",
+          "nesting": []
+        },
+        {
+          "index": 88,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 89,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 90,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:EFDDAD92-E73A-53BC-AAC7-A20170F624C5"
+          ]
+        },
+        {
+          "index": 91,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 92,
+          "id": "is.workflow.actions.math",
+          "nesting": []
+        },
+        {
+          "index": 93,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 94,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 95,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 96,
+          "id": "is.workflow.actions.math",
+          "nesting": []
+        },
+        {
+          "index": 97,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 98,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "if:E19BE539-4D09-5841-A85B-81620F5950AA"
+          ]
+        },
+        {
+          "index": 99,
+          "id": "is.workflow.actions.conditional",
+          "nesting": []
+        },
+        {
+          "index": 100,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 101,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": []
+        },
+        {
+          "index": 102,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 103,
+          "id": "is.workflow.actions.urlencode",
+          "nesting": []
+        },
+        {
+          "index": 104,
+          "id": "is.workflow.actions.downloadurl",
+          "nesting": []
+        },
+        {
+          "index": 105,
+          "id": "is.workflow.actions.repeat.count",
+          "nesting": []
+        },
+        {
+          "index": 106,
+          "id": "is.workflow.actions.delay",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 107,
+          "id": "is.workflow.actions.downloadurl",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 108,
+          "id": "is.workflow.actions.detect.dictionary",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 109,
+          "id": "is.workflow.actions.getvalueforkey",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 110,
+          "id": "is.workflow.actions.detect.dictionary",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 111,
+          "id": "is.workflow.actions.getvalueforkey",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 112,
+          "id": "is.workflow.actions.gettext",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 113,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 114,
+          "id": "is.workflow.actions.getvalueforkey",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 115,
+          "id": "is.workflow.actions.gettext",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 116,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 117,
+          "id": "is.workflow.actions.getvalueforkey",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 118,
+          "id": "is.workflow.actions.gettext",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 119,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 120,
+          "id": "is.workflow.actions.getvalueforkey",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 121,
+          "id": "is.workflow.actions.math",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 122,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 123,
+          "id": "is.workflow.actions.getvalueforkey",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 124,
+          "id": "is.workflow.actions.math",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 125,
+          "id": "is.workflow.actions.setvariable",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 126,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 127,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54"
+          ]
+        },
+        {
+          "index": 128,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 129,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B"
+          ]
+        },
+        {
+          "index": 130,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:934A868E-5289-502B-8B31-952DDAB6B1FC"
+          ]
+        },
+        {
+          "index": 131,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:934A868E-5289-502B-8B31-952DDAB6B1FC",
+            "if:D9D52BCE-F6BC-5935-909E-C297D0ECACC3"
+          ]
+        },
+        {
+          "index": 132,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:934A868E-5289-502B-8B31-952DDAB6B1FC",
+            "if:D9D52BCE-F6BC-5935-909E-C297D0ECACC3",
+            "if:76FD8FFF-4AA7-5BB4-84C3-4FCE80F2DEC9"
+          ]
+        },
+        {
+          "index": 133,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:934A868E-5289-502B-8B31-952DDAB6B1FC",
+            "if:D9D52BCE-F6BC-5935-909E-C297D0ECACC3"
+          ]
+        },
+        {
+          "index": 134,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:934A868E-5289-502B-8B31-952DDAB6B1FC"
+          ]
+        },
+        {
+          "index": 135,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B"
+          ]
+        },
+        {
+          "index": 136,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B"
+          ]
+        },
+        {
+          "index": 137,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:B240C6EA-D839-588D-946B-ABACC1F63477"
+          ]
+        },
+        {
+          "index": 138,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:B240C6EA-D839-588D-946B-ABACC1F63477",
+            "if:0FC9DFEC-F6E0-5BF0-AADB-9A6668D26DEC"
+          ]
+        },
+        {
+          "index": 139,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:B240C6EA-D839-588D-946B-ABACC1F63477",
+            "if:0FC9DFEC-F6E0-5BF0-AADB-9A6668D26DEC",
+            "if:B4A5C21A-40C0-5FB9-8769-450076301B98"
+          ]
+        },
+        {
+          "index": 140,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:B240C6EA-D839-588D-946B-ABACC1F63477",
+            "if:0FC9DFEC-F6E0-5BF0-AADB-9A6668D26DEC"
+          ]
+        },
+        {
+          "index": 141,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B",
+            "if:B240C6EA-D839-588D-946B-ABACC1F63477"
+          ]
+        },
+        {
+          "index": 142,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B"
+          ]
+        },
+        {
+          "index": 143,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:9A509A47-1996-5E27-862E-34C1772A239B"
+          ]
+        },
+        {
+          "index": 144,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 145,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 146,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:23F32743-5FC4-5624-AF15-DE198465E06A"
+          ]
+        },
+        {
+          "index": 147,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 148,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 149,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:92626179-8D9A-5667-B0B9-CC4C472171AB"
+          ]
+        },
+        {
+          "index": 150,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:92626179-8D9A-5667-B0B9-CC4C472171AB",
+            "if:AB5261F7-D976-58CF-ACF6-A4B626BE76C8"
+          ]
+        },
+        {
+          "index": 151,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:92626179-8D9A-5667-B0B9-CC4C472171AB"
+          ]
+        },
+        {
+          "index": 152,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 153,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 154,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:B123DAD7-26E8-5E56-A9C9-EC818EF1E36D"
+          ]
+        },
+        {
+          "index": 155,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 156,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 157,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:E8FA3FB2-E697-5E5A-8346-49859008E4B2"
+          ]
+        },
+        {
+          "index": 158,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 159,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 160,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:CCFC40B1-1D3B-5110-AE52-38988265BEDA"
+          ]
+        },
+        {
+          "index": 161,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 162,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 163,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:DABB0062-A8EC-52B7-8C7E-849F2984DF7C"
+          ]
+        },
+        {
+          "index": 164,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 165,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 166,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:1F6A0DDA-43C0-59FD-BDC3-68A9FCFE7345"
+          ]
+        },
+        {
+          "index": 167,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 168,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 169,
+          "id": "is.workflow.actions.output",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+            "if:6FDB7A17-D6FE-554D-8497-1B38879A7C84"
+          ]
+        },
+        {
+          "index": 170,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54",
+            "if:55A3FA8C-088A-5199-BD1B-0568C53A3CD1"
+          ]
+        },
+        {
+          "index": 171,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615",
+            "if:9D1CC21E-E014-5576-8147-731414F3AC54"
+          ]
+        },
+        {
+          "index": 172,
+          "id": "is.workflow.actions.conditional",
+          "nesting": [
+            "repeat:027B6F1F-CBBC-5243-A925-C07F252D4615"
+          ]
+        },
+        {
+          "index": 173,
+          "id": "is.workflow.actions.repeat.count",
+          "nesting": []
+        },
+        {
+          "index": 174,
+          "id": "is.workflow.actions.output",
+          "nesting": []
+        }
+      ]
+    },
+    {
+      "name": "暖气按一下",
+      "file": "暖气按一下.shortcut",
+      "action_count": 4,
+      "tree": [
+        {
+          "index": 0,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 1,
+          "id": "is.workflow.actions.runworkflow",
+          "nesting": []
+        },
+        {
+          "index": 2,
+          "id": "is.workflow.actions.speaktext",
+          "nesting": []
+        },
+        {
+          "index": 3,
+          "id": "is.workflow.actions.output",
+          "nesting": []
+        }
+      ]
+    },
+    {
+      "name": "暖气最暖",
+      "file": "暖气最暖.shortcut",
+      "action_count": 4,
+      "tree": [
+        {
+          "index": 0,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 1,
+          "id": "is.workflow.actions.runworkflow",
+          "nesting": []
+        },
+        {
+          "index": 2,
+          "id": "is.workflow.actions.speaktext",
+          "nesting": []
+        },
+        {
+          "index": 3,
+          "id": "is.workflow.actions.output",
+          "nesting": []
+        }
+      ]
+    },
+    {
+      "name": "暖气停止本次动作",
+      "file": "暖气停止本次动作.shortcut",
+      "action_count": 4,
+      "tree": [
+        {
+          "index": 0,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 1,
+          "id": "is.workflow.actions.runworkflow",
+          "nesting": []
+        },
+        {
+          "index": 2,
+          "id": "is.workflow.actions.speaktext",
+          "nesting": []
+        },
+        {
+          "index": 3,
+          "id": "is.workflow.actions.output",
+          "nesting": []
+        }
+      ]
+    },
+    {
+      "name": "查询室温",
+      "file": "查询室温.shortcut",
+      "action_count": 4,
+      "tree": [
+        {
+          "index": 0,
+          "id": "is.workflow.actions.gettext",
+          "nesting": []
+        },
+        {
+          "index": 1,
+          "id": "is.workflow.actions.runworkflow",
+          "nesting": []
+        },
+        {
+          "index": 2,
+          "id": "is.workflow.actions.speaktext",
+          "nesting": []
+        },
+        {
+          "index": 3,
+          "id": "is.workflow.actions.output",
+          "nesting": []
+        }
+      ]
+    }
+  ]
+}

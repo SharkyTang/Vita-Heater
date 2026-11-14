@@ -1,0 +1,10 @@
+STATUS version=10_Button_Controller-20261113-v3 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=4F0155007FFF0C107B crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2153 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v3 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=4F0155007FFF0C107B crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2154 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v3 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=500155007FFF0C10D5 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2161 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v3 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=500155007FFF0C10D5 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2152 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v3 pwm=OFF phase=idle calibrated=no WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=no error=conversion_not_started
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=500155007FFF0C10D5 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2151 wifi_status=3

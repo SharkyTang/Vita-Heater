@@ -1,0 +1,30 @@
+{
+  "utc": "2026-11-13T13:43:05.388414+00:00",
+  "offline_only": true,
+  "results": [
+    {
+      "operation": "press",
+      "exit_code": 0,
+      "output": "按压流程完成，请确认暖气响应。",
+      "error": ""
+    },
+    {
+      "operation": "warmest",
+      "exit_code": 0,
+      "output": "四次按压流程完成，请确认暖气实际档位。",
+      "error": ""
+    },
+    {
+      "operation": "cancel",
+      "exit_code": 0,
+      "output": "本次流程已取消，余下次数不再执行；请观察摆臂位置。",
+      "error": ""
+    },
+    {
+      "operation": "temperature",
+      "exit_code": 0,
+      "output": "最近上报室温20.5摄氏度，测量于118秒前。",
+      "error": ""
+    }
+  ]
+}

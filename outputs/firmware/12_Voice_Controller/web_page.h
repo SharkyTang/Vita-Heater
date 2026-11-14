@@ -1,0 +1,155 @@
+#pragma once
+
+const char PAGE[] PROGMEM = R"HTML(<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>暖气按钮附件</title><style>
+*{box-sizing:border-box}body{margin:0;padding:24px 16px;background:#eef2f6;color:#172638;font:16px system-ui,-apple-system,sans-serif}main{max-width:480px;margin:auto;background:white;border-radius:20px;padding:24px}h1{font-size:26px;margin:0 0 20px}p{line-height:1.6}button,input{font:inherit;border-radius:11px;min-height:50px}button{border:0;padding:10px 14px;background:#e7edf6;color:#163d70;cursor:pointer}button:disabled{opacity:.45;cursor:default}.primary{width:100%;font-size:22px;background:#2254cd;color:white;margin:14px 0 10px}.cancel{width:100%;color:#9c2830;background:#ffebeb}.status{padding:14px;border-radius:12px;background:#edf3ff}.temperature{font-size:32px;font-variant-numeric:tabular-nums;margin:22px 0 0}.hint{font-size:14px;color:#526277}.bad{background:#fff0df;color:#783e0d}details{border-top:1px solid #dde3eb;margin-top:25px;padding-top:20px}summary{cursor:pointer;font-weight:600}.row{display:flex;gap:8px;margin:10px 0}.row>*{flex:1;min-width:0}input{width:100%;border:1px solid #8d9baa;padding:10px}label{display:block;margin-top:16px}.measure{font-size:14px;color:#526277;margin-top:5px}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #172638;outline-offset:3px}
+</style></head><body><main><h1>暖气按钮附件</h1>
+<div id="status" class="status" role="status" aria-live="polite">正在连接，只读取状态…</div>
+<p id="bootNotice" class="hint bad" role="status" hidden></p>
+<p id="temperature" class="temperature">— ℃</p><p id="measure" class="measure">等待新测量</p>
+<button id="warmest" class="primary" type="button" disabled>一键最暖 · 按4次</button>
+<button id="press" class="primary" type="button" disabled>按一下</button>
+<button id="cancel" class="cancel" type="button" disabled>取消并退回</button>
+<p id="notice" class="hint" role="status">未校准时，正式按压不可用。</p>
+<p id="cloud" class="hint">Blynk：正在检查</p>
+<p class="hint">“流程完成”只表示摆臂动作结束，不证明暖气已到最暖档；实际档位请现场确认。四次流程一旦开始，关闭网页或断开 Wi-Fi 后仍由本机继续既定4次；“取消并退回”会终止余下次数并退回松开位。重复点击不排队、不重发。</p>
+<details><summary>安装位置校准</summary>
+<p id="bootDetails" class="hint">上次启动原因：等待读取。</p>
+<p class="hint">先确认摆臂周围安全。首次请手动输入你选择的当前位置刻度，再点“移动到此值”；程序不会猜测松开位或自动扫动。刻度为控制脉宽，不是实测角度。</p>
+<label for="pulse">位置（1000–2000 μs）</label><input id="pulse" type="number" inputmode="numeric" min="1000" max="2000" step="1" placeholder="请手动输入" autocomplete="off" disabled>
+<p class="hint">请输入 1000–2000 μs；原 09 刻度 n 换算为 1000 + 10 × n。只修改输入框不会移动，须再点“移动到此值”。</p>
+<p id="inputHint" class="hint" role="status">尚未输入位置；请先填入你已确定可安全到达的值。</p>
+<div class="row"><button id="minus" type="button" disabled>−5 μs</button><button id="jog" type="button" disabled>移动到此值</button><button id="plus" type="button" disabled>＋5 μs</button></div>
+<p class="hint">每次微调只有 5 μs，肉眼可能不明显；先观察位置与控制脉宽，不要因此连续盲点或自行加大幅度。</p>
+<p id="position" class="hint">控制信号尚未启动。</p>
+<p id="leaseNotice" class="hint" role="status">校准每次手动调节后最多保持 15 秒；页面不会自动续期。</p>
+<div class="row"><button id="markRelease" type="button" disabled>记录完全松开位</button><button id="markPress" type="button" disabled>记录刚好触发位</button></div>
+<p id="calibration" class="hint">松开位：未记录；按压位：未记录</p>
+<button id="save" type="button" disabled>保存这两个位置</button>
+<p class="hint">每次只微调并观察，到位后再记录。请先记录完全松开位，再寻找刚好触发位。保存前点“取消并退回”：已有刚记录或保存的松开位时，取消或 15 秒无操作都会退回该位置；尚未记录任何松开位时，仅停止控制信号，不能保证机械松开。观察退回完成后再保存。换舵盘或支架后重新校准。</p>
+</details><noscript><p>请启用 JavaScript 才能操作。</p></noscript></main><script>
+'use strict';
+const token='{{TOKEN}}',session='{{SESSION}}';
+const el=id=>document.getElementById(id);
+let snapshot=null,snapshotAt=0,online=false,expired=false,inFlight=false,reading=false,requestCounter=0,actionRevision=0,stickyNotice=false,lastJogAt=null,lastUserOp=null;
+const phases={idle:'待命',preparing:'准备松开位',pressing:'按压',holding:'短暂停留',returning:'返回',settling:'返回稳定中',intermission:'等待下一次',completed:'按压流程完成',cancelled:'已取消 / 校准已结束，请观察松开情况',calibrating:'正在校准',fault:'控制故障，请现场检查'};
+function message(text,bad=false,sticky=true){el('notice').textContent=text;el('notice').className='hint'+(bad?' bad':'');if(sticky)stickyNotice=true;}
+function validPulse(value){return /^\d{4}$/.test(String(value))&&Number(value)>=1000&&Number(value)<=2000;}
+function inputHint(){
+  const value=el('pulse').value;
+  el('inputHint').textContent=value===''?'尚未输入位置；请先填入你已确定可安全到达的值。':validPulse(value)?'输入有效；点“移动到此值”后才会移动。':'输入无效：请填 1000–2000 之间的整数；原 09 的 0–100 刻度需要先换算。';
+  el('inputHint').className='hint'+(value!==''&&!validPulse(value)?' bad':'');
+}
+function available(op){
+  if(!online||expired||inFlight||!snapshot)return false;
+  if(op==='cancel')return !!snapshot.pwm||!!snapshot.busy;
+  if(snapshot.fault)return false;
+  if(op==='press'||op==='warmest')return !!snapshot.calibrated&&!snapshot.busy&&!snapshot.pwm&&!snapshot.cooling;
+  const calibrating=snapshot.phase==='calibrating';
+  if(op==='jog')return !snapshot.cooling&&(!snapshot.busy||calibrating);
+  if(op==='mark_release')return calibrating&&!!snapshot.recordable;
+  if(op==='mark_press')return calibrating&&!!snapshot.recordable&&!!snapshot.releaseMarked;
+  if(op==='save')return !!snapshot.canSave&&!snapshot.busy&&!snapshot.pwm&&validPulse(snapshot.release)&&validPulse(snapshot.press)&&snapshot.release!==snapshot.press;
+  return false;
+}
+function controls(){
+  el('press').disabled=!available('press');el('warmest').disabled=!available('warmest');el('cancel').disabled=!available('cancel');
+  el('pulse').disabled=!available('jog');
+  for(const id of ['jog','minus','plus'])el(id).disabled=!available('jog')||!validPulse(el('pulse').value);
+  el('markRelease').disabled=!available('mark_release');el('markPress').disabled=!available('mark_press');el('save').disabled=!available('save');
+  inputHint();
+}
+function renderBoot(s){
+  const known=Number.isInteger(s.boot_reset_code)&&s.boot_reset_code>=0&&typeof s.boot_reset==='string'&&s.boot_reset.length>0;
+  const running=Number.isInteger(s.uptime_ms)&&s.uptime_ms>=0?'；本次运行 '+Math.floor(s.uptime_ms/1000)+' 秒':'';
+  el('bootDetails').textContent=known?'上次启动原因：'+s.boot_reset+running:'上次启动原因：等待读取。';
+  // Ordinary power-on, external reset and deep-sleep wake stay in diagnostics.
+  // Other reason text comes from the device; this display never starts actions.
+  const attention=known&&![1,2,8].includes(s.boot_reset_code);
+  el('bootNotice').hidden=!attention;
+  el('bootNotice').textContent=attention?'上次重启：'+s.boot_reset+'。这是启动原因记录，仍需确认原因。':'';
+}
+function expire(){expired=true;online=false;controls();el('status').textContent='页面已过期，请刷新后操作';el('status').className='status bad';message('设备会话已变化，旧页面不能发送指令。',true);}
+function applyState(s){
+  renderBoot(s);
+  if(s.session!==session){expire();return false;}
+  if(expired||typeof s.phase!=='string')return false;
+  const previous=snapshot;
+  snapshot=s;snapshotAt=Date.now();online=true;
+  const batchPhase=['preparing','pressing','holding','returning','settling','intermission','completed','cancelled','fault'].includes(s.phase);
+  const batchProgress=batchPhase&&s.total_cycles===4&&Number.isInteger(s.completed_cycles)&&s.completed_cycles>=0&&s.completed_cycles<=4?'已完成 '+s.completed_cycles+'/4 · ':'';
+  el('status').textContent=batchProgress+(phases[s.phase]||s.phase)+(s.cooling?' · 请等 2 秒':'');el('status').className='status'+(s.fault?' bad':'');
+  const t=s.temperature;
+  if(t&&t.valid&&Number.isFinite(t.celsius)){
+    el('temperature').textContent=t.celsius.toFixed(1)+' ℃';
+    el('measure').textContent='测量于 '+Math.max(0,Math.floor(Number(t.age)||0))+' 秒前';
+  }else{el('temperature').textContent='— ℃';el('measure').textContent='温度无效或已过期'+(t&&t.error?' · '+t.error:'');}
+  el('cloud').textContent='Blynk：'+(s.cloud||'未连接');
+  el('position').textContent=s.pwm?'当前控制脉宽：'+s.pulse+' μs'+(s.recordable?'，可记录':'，正在到位'):'控制信号已停止；机械位置请现场观察。';
+  el('calibration').textContent='松开位：'+(validPulse(s.release)?s.release+' μs':'未记录')+'；按压位：'+(validPulse(s.press)?s.press+' μs':'未记录');
+  if(previous&&previous.phase==='calibrating'&&s.phase!=='calibrating'&&lastUserOp!=='cancel'){
+    const mayHaveExpired=lastJogAt===null||Date.now()-lastJogAt>=15000;
+    if(mayHaveExpired){
+      el('leaseNotice').textContent='校准已结束：15 秒未继续手动调节会结束校准，有松开点时本机退回，否则只停控制信号。请观察摆臂；重新调节须再次手动点击。';lastJogAt=null;
+    }
+  }
+  if(!stickyNotice){
+    if(s.calibrated&&validPulse(s.release)&&validPulse(s.press))message('已保存：松开 '+s.release+' μs，按下 '+s.press+' μs。点“按一下”只执行一次往返。',false,false);
+    else if(!s.calibrated)message('请先在下方完成两点校准并保存；正式按压保持禁用。',false,false);
+  }
+  controls();return true;
+}
+function offline(){online=false;controls();el('status').textContent='离线 · 请连接 ESP32-Servo';el('status').className='status bad';message('暂时未确认状态；请观察摆臂。恢复后只查询状态，不会重发动作。',true);}
+async function readState(){
+  if(reading||expired||inFlight)return;reading=true;const revision=actionRevision;
+  const abort=new AbortController(),timeout=setTimeout(()=>abort.abort(),4500);
+  try{const r=await fetch('/state',{cache:'no-store',signal:abort.signal});if(!r.ok)throw new Error();const s=await r.json();if(revision===actionRevision)applyState(s);}
+  catch(e){if(revision===actionRevision)offline();}finally{clearTimeout(timeout);reading=false;}
+}
+function newRequest(expires){
+  const unique=typeof crypto!=='undefined'&&crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+(++requestCounter)+'-'+Math.random().toString(36).slice(2);
+  return session+'-'+unique+'-'+expires;
+}
+async function action(op,pulse){
+  const age=Date.now()-snapshotAt;
+  if(!snapshot||!Number.isInteger(snapshot.now)||snapshot.now<0||snapshot.now>4294967295||age<0||age>=10000){
+    message('状态已过期，正在重新读取；确认新状态后请再手动点击一次。',true);readState();return;
+  }
+  if(!available(op))return;
+  if(op==='jog'&&!validPulse(pulse)){message('请输入 1000–2000 之间的整数。',true);return;}
+  const expires=String((snapshot.now+10000)>>>0),request=newRequest(expires),body=new URLSearchParams({token,session,request,op,expires});if(op==='jog')body.set('pulse',String(pulse));
+  const sentAt=Date.now();lastUserOp=op;inFlight=true;++actionRevision;controls();message('正在发送本次指令…');
+  const abort=new AbortController(),timeout=setTimeout(()=>abort.abort(),5000);
+  try{
+    const r=await fetch('/action',{method:'POST',body,cache:'no-store',signal:abort.signal});
+    const s=await r.json();
+    if(r.status===403){expire();return;}
+    if(!applyState(s))return;
+    if(s.request!==request){message('未收到与本次指令匹配的回执；只查询状态，不自动重发。',true);return;}
+    const result=s.result;
+    const rejections={busy:'设备正忙或仍在 2 秒冷却中；请等状态恢复后再手动点击。',stale:'本次请求已过期；请确认新状态后再手动点击，不会自动重发。',full:'短时间请求过多；请稍等约 15 秒后再手动点击，没有排队。',invalid:'输入或请求格式无效；请确认位置为 1000–2000 之间的整数。',uncalibrated:'尚未保存有效的两点校准，请先完成校准。',fault:'控制故障；请现场检查摆臂与供电。'};
+    if(!r.ok)message('本次指令未接受：'+(rejections[result]||'请查看设备状态后再手动操作。'),true);
+    else if(result==='completed')message('本次按压流程完成；暖气是否响应、是否到最暖档请现场确认。');
+    else if(result==='accepted'){
+      if(op==='jog'){lastJogAt=sentAt;el('leaseNotice').textContent='校准保持已开始：15 秒内可继续手动微调；没有新的手动调节会结束校准，页面不会自动续期。';}
+      if(op==='cancel')lastJogAt=null;
+      message(op==='warmest'?'4次流程已接收，请观察完成次数；断网后本机继续，可取消并终止余下次数。':op==='press'?'指令已接收，请观察按压与退回状态。':op==='cancel'?(s.total_cycles===4?'取消已接收，将终止余下次数并退回；请观察摆臂和状态。':'取消已接收，请观察位置与状态。'):op==='save'?'校准已保存。':op==='jog'?'位置指令已接收；请观察控制脉宽与摆臂。15 秒不再手动调节将结束校准，有松开点时退回。':'指令已接收，请观察位置与状态。');
+    }
+    else if(result==='duplicate')message('这是已处理的同一请求，没有再次动作。');
+    else message('本次回执：'+(result||'已收到，继续查看设备状态')+'。');
+  }catch(e){offline();}
+  finally{clearTimeout(timeout);inFlight=false;controls();if(!online&&!expired)readState();}
+}
+el('press').addEventListener('click',()=>action('press'));
+el('warmest').addEventListener('click',()=>action('warmest'));
+el('cancel').addEventListener('click',()=>action('cancel'));
+el('jog').addEventListener('click',()=>action('jog',el('pulse').value));
+function nudge(delta){if(!available('jog')||!validPulse(el('pulse').value))return;const pulse=Number(el('pulse').value)+delta;if(pulse<1000||pulse>2000)return;el('pulse').value=String(pulse);action('jog',pulse);}
+el('minus').addEventListener('click',()=>nudge(-5));el('plus').addEventListener('click',()=>nudge(5));
+el('pulse').addEventListener('input',controls);
+el('markRelease').addEventListener('click',()=>action('mark_release'));
+el('markPress').addEventListener('click',()=>action('mark_press'));
+el('save').addEventListener('click',()=>action('save'));
+readState();setInterval(readState,2000);
+</script></body></html>)HTML";

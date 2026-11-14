@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-13T14:01:31.915158+00:00",
+  "offline_only": false,
+  "real_actions_sent": 0,
+  "results": [
+    {
+      "operation": "temperature",
+      "exit_code": 0,
+      "output": "最近上报室温20.4摄氏度，测量于91秒前。",
+      "error": ""
+    }
+  ]
+}

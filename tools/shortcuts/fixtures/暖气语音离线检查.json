@@ -1,0 +1,2677 @@
+{
+  "WFWorkflowName": "暖气语音离线检查",
+  "WFWorkflowClientVersion": "4711",
+  "WFWorkflowMinimumClientVersion": 900,
+  "WFWorkflowMinimumClientVersionString": "900",
+  "WFWorkflowIcon": {
+    "WFWorkflowIconStartColor": 4282601983,
+    "WFWorkflowIconGlyphNumber": 59511
+  },
+  "WFWorkflowActions": [
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "FIXTURE_NO_DEVICE_KEY",
+        "UUID": "A3C07034-25E2-58BB-B022-9DFB380E6693"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "A3C07034-25E2-58BB-B022-9DFB380E6693",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Token",
+        "UUID": "502005D1-6EB2-5117-A7F5-845785776429"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvariable",
+      "WFWorkflowActionParameters": {
+        "WFVariable": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ExtensionInput"
+          }
+        },
+        "UUID": "F408891C-A067-5A41-98AE-70F46B59CB93"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "F408891C-A067-5A41-98AE-70F46B59CB93",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "UUID": "33DAA4CC-16BB-5F00-B817-9BE2BFBD3993"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "33DAA4CC-16BB-5F00-B817-9BE2BFBD3993",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Operation",
+        "UUID": "8120B7C5-313B-5AB6-9A78-4F39D878D94D"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "completed",
+        "UUID": "9E3E4919-F7EC-5900-A0FC-09C5914EE184"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "9E3E4919-F7EC-5900-A0FC-09C5914EE184",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "FixtureResult",
+        "UUID": "5B96A90B-F9C6-5959-8D96-BFED4D330F60"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "1",
+        "UUID": "2638D42A-5A87-5311-87BE-2BC9027B572A"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "2638D42A-5A87-5311-87BE-2BC9027B572A",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "FixtureCompleted",
+        "UUID": "31B36BB9-8B29-5EE0-85FE-A233D7B46116"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "1",
+        "UUID": "385B90FC-89C1-5534-BF77-228AB49B1E86"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "385B90FC-89C1-5534-BF77-228AB49B1E86",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "FixtureTotal",
+        "UUID": "3264EDBD-23D0-5B02-BC16-C21011320F7B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "75425000-FB95-529F-9542-97EF57982821",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "warmest",
+        "UUID": "6ABCA51A-AE0A-5DF9-A87F-1771924E96AD"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "4",
+        "UUID": "6785C6F5-D1FA-51D4-8453-40A65DF51A39"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "6785C6F5-D1FA-51D4-8453-40A65DF51A39",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "FixtureCompleted",
+        "UUID": "FF96011A-08BC-5DCD-8D79-C3D5E8C58FC4"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "4",
+        "UUID": "CD7EB037-5678-586B-8181-93C0265F861E"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "CD7EB037-5678-586B-8181-93C0265F861E",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "FixtureTotal",
+        "UUID": "344B783B-75CC-5391-A304-C65604E916B7"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "75425000-FB95-529F-9542-97EF57982821",
+        "UUID": "49D70835-5A6E-548B-9374-55D49D1156D0"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "F00A1BC3-3775-51BB-A58D-0E001F6F0DFA",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "cancel",
+        "UUID": "42179DDC-0176-5291-9939-E3AD189728D7"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "cancelled",
+        "UUID": "F349A9A2-93A8-5CB8-9079-3006F5A7BD3B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "F349A9A2-93A8-5CB8-9079-3006F5A7BD3B",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "FixtureResult",
+        "UUID": "4FD0810A-C2DA-5F86-AB0C-B16B38D7DD92"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "0",
+        "UUID": "2E637DE4-66E1-52C3-B2E3-4A1E075B9A1A"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "2E637DE4-66E1-52C3-B2E3-4A1E075B9A1A",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "FixtureCompleted",
+        "UUID": "C82E0BDA-02FA-5F02-B05B-A06ACF83712D"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "0",
+        "UUID": "117C67F0-F818-5625-8C1C-42E4C137B5B1"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "117C67F0-F818-5625-8C1C-42E4C137B5B1",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "FixtureTotal",
+        "UUID": "264350BB-7D36-50FE-8E58-7BE5B09DA779"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "F00A1BC3-3775-51BB-A58D-0E001F6F0DFA",
+        "UUID": "2F1B8C75-8A40-54BB-9420-68044AADFE74"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "no",
+        "UUID": "9896DE4F-2C8C-58B5-9E70-84AA2DA9E593"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "9896DE4F-2C8C-58B5-9E70-84AA2DA9E593",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Allowed",
+        "UUID": "FDC96C02-5C59-5E1A-A6D7-DCEE24EF3258"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "6F556A10-71DC-526F-91E3-DC6CBEA03999",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "press",
+        "UUID": "28F6DE31-90C9-58B0-A9F4-DF91DD6BA961"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "yes",
+        "UUID": "08368508-F157-591D-95A2-9C7B302A4149"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "08368508-F157-591D-95A2-9C7B302A4149",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Allowed",
+        "UUID": "55C68561-A526-5A76-8264-A8688F3E9BD5"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "6F556A10-71DC-526F-91E3-DC6CBEA03999",
+        "UUID": "8E1AD30B-5BF4-56B3-AD9C-A55FC656EEA2"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "03E1EB11-96CC-5D8B-BAE3-5E53FD6821A4",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "warmest",
+        "UUID": "FDF6479A-430C-5F71-9C8C-84583AAD10CF"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "yes",
+        "UUID": "361DFDC8-8368-5317-B742-DC31FA96A5C1"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "361DFDC8-8368-5317-B742-DC31FA96A5C1",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Allowed",
+        "UUID": "6ADF4346-57C5-5296-A3DE-427B825CD56A"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "03E1EB11-96CC-5D8B-BAE3-5E53FD6821A4",
+        "UUID": "953FDDF0-EFA6-506B-858A-2CF9537B01F5"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "DFFD4892-2FE5-5C8A-AA78-4BDCEE8459D0",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "cancel",
+        "UUID": "C6946515-2A8D-5318-B88D-0BDB4DED691D"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "yes",
+        "UUID": "9DFB39A0-6ADD-5C4C-BD7E-1CA6E283B406"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "9DFB39A0-6ADD-5C4C-BD7E-1CA6E283B406",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Allowed",
+        "UUID": "45DBEB37-EFD0-57AB-9550-84B9CAFCE029"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "DFFD4892-2FE5-5C8A-AA78-4BDCEE8459D0",
+        "UUID": "D913B95F-9392-5A64-B5F1-DA9A6627A0D0"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "CE07FE95-E028-5542-9EBA-DA4C0B75BDBA",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "temperature",
+        "UUID": "921D6ADE-F9BC-56C7-93F5-6F5E9B762AFB"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "yes",
+        "UUID": "5C6C05AF-F533-57D8-B786-B0081C4818D4"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "5C6C05AF-F533-57D8-B786-B0081C4818D4",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Allowed",
+        "UUID": "EC9E1D14-C8D6-579F-9490-36F2AF9A7C36"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "CE07FE95-E028-5542-9EBA-DA4C0B75BDBA",
+        "UUID": "EB9449F4-9C52-5EA5-993A-6E4A88AC1E06"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "B88B6ACF-B7B2-59BB-A8B8-1ADECC5E8C28",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Allowed"
+            }
+          }
+        },
+        "WFCondition": 5,
+        "WFConditionalActionString": "yes",
+        "UUID": "AE7CFAA0-A99D-5BBE-8105-10E24F160248"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "操作无效。请运行四个暖气口令之一；没有发送动作。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "5F4E7FFF-3947-5CD6-B693-8F2FCD62844E"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "B88B6ACF-B7B2-59BB-A8B8-1ADECC5E8C28",
+        "UUID": "5F2B1FE6-5411-5D31-9C42-37B9F93ACA37"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "AA195C0F-5897-5589-8C04-17B6EF1A91C8",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Token"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "YOUR_BLYNK_DEVICE_TOKEN",
+        "UUID": "08C04C4F-7079-5800-ADD3-BBD3B7991400"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "请先在暖气语音入口配置个人设备令牌；没有发送动作。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "ABF086A7-909E-5BFD-AF14-8777E5665EFE"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "AA195C0F-5897-5589-8C04-17B6EF1A91C8",
+        "UUID": "6154BB37-B45F-5542-A759-A3C3AF74B0FF"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "4380A49B-340B-567F-9AB2-39D384D28325",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Token"
+            }
+          }
+        },
+        "WFCondition": 101,
+        "UUID": "6C7693BA-F0BE-5564-8C2E-39782298104E"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "请先在暖气语音入口配置个人设备令牌；没有发送动作。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "0FA35DB0-C242-5E5D-BCAB-7D71CC44F1EE"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "4380A49B-340B-567F-9AB2-39D384D28325",
+        "UUID": "253D69A6-23A9-5A03-B296-DCA57BA44EB5"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "1970-01-01T00:00:00Z",
+        "UUID": "7D8E802C-C65A-50CC-8CEC-73ADCB98B966"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.detect.date",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "7D8E802C-C65A-50CC-8CEC-73ADCB98B966",
+            "OutputName": "Result"
+          }
+        },
+        "UUID": "335C4E51-D3BC-5399-9864-C5471307E4E5"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "335C4E51-D3BC-5399-9864-C5471307E4E5",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Epoch",
+        "UUID": "26D0B4BD-11C1-5436-8168-D2CC2AB9E0D3"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "09675DCB-27F6-5830-9AB0-F8BCEFDF0419",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "temperature",
+        "UUID": "8ADB6030-80C6-5D0F-96F6-308A804A8B34"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "{\"v2\": 20.5, \"v7\": \"1794577267\"}",
+        "UUID": "8180AABF-1055-5D55-B19C-BF97AF8DE4DC"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.detect.dictionary",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "8180AABF-1055-5D55-B19C-BF97AF8DE4DC",
+            "OutputName": "Result"
+          }
+        },
+        "UUID": "D2F2F1AF-C140-5AA2-9D6D-8CC00A068660"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "D2F2F1AF-C140-5AA2-9D6D-8CC00A068660",
+            "OutputName": "Result"
+          }
+        },
+        "WFDictionaryKey": "v7",
+        "WFGetDictionaryValueType": "Value",
+        "UUID": "DC459027-BDA6-583D-81FB-EFE219849766"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "DC459027-BDA6-583D-81FB-EFE219849766",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "UUID": "55DF2D94-AEF2-58CD-BE90-A97F3385D4CC"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "55DF2D94-AEF2-58CD-BE90-A97F3385D4CC",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "MeasuredUTC",
+        "UUID": "093C17A8-A587-5711-9687-C9BAC17BC224"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "D2F2F1AF-C140-5AA2-9D6D-8CC00A068660",
+            "OutputName": "Result"
+          }
+        },
+        "WFDictionaryKey": "v2",
+        "WFGetDictionaryValueType": "Value",
+        "UUID": "97A5F5E0-9FF1-54C6-8BD2-E6D4F84343E5"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "97A5F5E0-9FF1-54C6-8BD2-E6D4F84343E5",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "UUID": "A909E7EE-F47D-57E2-8A5A-DA6C76830B35"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "A909E7EE-F47D-57E2-8A5A-DA6C76830B35",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "TemperatureRaw",
+        "UUID": "190BFBB5-7A44-50A1-811B-9BAF6F368D35"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "6AE5F0E1-2E44-55CA-8166-FDEF322E9433",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "MeasuredUTC"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "invalid",
+        "UUID": "4A502B02-4B42-58C9-8C0D-515B2B5F32AF"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "当前温度不可用：没有有效的新测量时间。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "6D17CEB2-9686-56ED-85DF-DF47A1510275"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "6AE5F0E1-2E44-55CA-8166-FDEF322E9433",
+        "UUID": "7556B1D1-0CF9-53C0-94C1-A58C9FE5E7C0"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "8BC392AD-66B3-5118-9FAF-3B86A01FCEC1",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "MeasuredUTC"
+            }
+          }
+        },
+        "WFCondition": 101,
+        "UUID": "9C024C1D-15B6-5111-837D-79213AB79234"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "当前温度不可用：没有有效的新测量时间。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "647284A0-7C9A-5715-9C24-6BEFBB7F7734"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "8BC392AD-66B3-5118-9FAF-3B86A01FCEC1",
+        "UUID": "F4165B74-6C2D-5991-9567-C7A75EC84773"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "727BB990-A607-5C9C-9492-FBDD9600EA87",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "TemperatureRaw"
+            }
+          }
+        },
+        "WFCondition": 101,
+        "UUID": "E3DC55D9-1CE3-58F1-ACFF-41DA2CF39AD9"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "当前温度不可用：没有有效温度。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "BD11508C-84E5-572D-99C6-D87ECDA61942"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "727BB990-A607-5C9C-9492-FBDD9600EA87",
+        "UUID": "FF34BC3E-2874-57BD-B22E-F75D0C8011BD"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettimebetweendates",
+      "WFWorkflowActionParameters": {
+        "WFTimeUntilFromDate": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "Variable",
+                "VariableName": "Epoch"
+              }
+            }
+          }
+        },
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "CurrentDate"
+              }
+            }
+          }
+        },
+        "WFTimeUntilUnit": "Seconds",
+        "UUID": "CD345CBA-DC62-5EF3-BA58-900DC0DE4A34"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.round",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "CD345CBA-DC62-5EF3-BA58-900DC0DE4A34",
+            "OutputName": "Result"
+          }
+        },
+        "WFRoundTo": "Ones Place",
+        "WFRoundMode": "Always Round Down",
+        "UUID": "592578BC-CEFB-513D-8703-302E1BF763BC"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "592578BC-CEFB-513D-8703-302E1BF763BC",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "TemperatureNow",
+        "UUID": "C35DFC73-EBF5-540B-9430-A6E3146F1366"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.math",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "Variable",
+            "VariableName": "TemperatureNow"
+          }
+        },
+        "WFMathOperation": "-",
+        "WFMathOperand": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "Variable",
+            "VariableName": "MeasuredUTC"
+          }
+        },
+        "UUID": "12BCB352-985F-5633-9823-8A33B33E4992"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "12BCB352-985F-5633-9823-8A33B33E4992",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Age",
+        "UUID": "9A6D27C1-81B1-513D-ACF6-FC1C1279BF79"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "7438C6AE-8D3E-59C0-83E1-A0D9F1AF96DE",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Age"
+            }
+          }
+        },
+        "WFCondition": 0,
+        "WFNumberValue": 0,
+        "UUID": "6EEA9D03-F81A-5AA8-A7FA-A5D574F7D5CF"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "当前温度不可用：测量时间与手机时间不一致。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "F8679BF4-01E8-54F3-8492-EBFDA665F892"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "7438C6AE-8D3E-59C0-83E1-A0D9F1AF96DE",
+        "UUID": "B28A5DAF-E23C-5DEB-BEBA-714113D41989"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "5B0BBEC1-21C8-5E46-98B8-B35651D480FD",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Age"
+            }
+          }
+        },
+        "WFCondition": 2,
+        "WFNumberValue": 180,
+        "UUID": "C0C9A463-3E23-5368-A9FB-24B6044E5E80"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "当前温度不可用：最近测量已超过3分钟。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "E4223EF8-FF14-52D1-8E97-F4B2673E84CA"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "5B0BBEC1-21C8-5E46-98B8-B35651D480FD",
+        "UUID": "1E7AF369-DB7D-5843-969B-73B43F120BD0"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.math",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "Variable",
+            "VariableName": "TemperatureRaw"
+          }
+        },
+        "WFMathOperation": "+",
+        "WFMathOperand": 0,
+        "UUID": "A9E7036D-CF35-5FAA-887D-77EDDC954858"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "A9E7036D-CF35-5FAA-887D-77EDDC954858",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Temperature",
+        "UUID": "E36BAEC7-5B10-5F2C-A75B-DA58A0FDA9B8"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "3AD21103-11B8-5C46-910E-F192CCD4C9BD",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Temperature"
+            }
+          }
+        },
+        "WFCondition": 0,
+        "WFNumberValue": -55,
+        "UUID": "87438441-41EA-56FD-B609-FE7AD06927CD"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "当前温度不可用：读数超出传感器范围。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "A99B007A-0907-53AD-B66A-8FFEEC606C06"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "3AD21103-11B8-5C46-910E-F192CCD4C9BD",
+        "UUID": "CE16E47C-437B-599B-9B42-CA0E19F2F423"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "E4AEB40F-E34B-5E53-8D14-62949FFA8E94",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Temperature"
+            }
+          }
+        },
+        "WFCondition": 2,
+        "WFNumberValue": 125,
+        "UUID": "A4CD7043-DA08-5285-A55D-81FCB57BE025"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "当前温度不可用：读数超出传感器范围。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "2EFD1A19-81F1-5067-9A71-820351F6BBAD"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "E4AEB40F-E34B-5E53-8D14-62949FFA8E94",
+        "UUID": "B8746DDE-BF5B-5881-AF85-BC98C56F05BA"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.round",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "Variable",
+            "VariableName": "Temperature"
+          }
+        },
+        "WFRoundTo": "Tenths",
+        "WFRoundMode": "Normal",
+        "UUID": "2E8CFDE7-AE39-554C-9AC2-27AFFDB7E829"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "最近上报室温￼摄氏度，测量于￼秒前。",
+            "attachmentsByRange": {
+              "{6, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "2E8CFDE7-AE39-554C-9AC2-27AFFDB7E829",
+                "OutputName": "Result"
+              },
+              "{14, 1}": {
+                "Type": "Variable",
+                "VariableName": "Age"
+              }
+            }
+          }
+        },
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "A05F2EE8-67F5-5943-BCB7-228654A17B2C"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "09675DCB-27F6-5830-9AB0-F8BCEFDF0419",
+        "UUID": "7FFB7C51-BEC3-54B4-8976-F4515A2FEE0D"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "{\"v4\": \"FIXTURE-1\", \"v7\": \"1794577267\"}",
+        "UUID": "797B386B-77E8-5125-98F5-982ED0F06410"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.detect.dictionary",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "797B386B-77E8-5125-98F5-982ED0F06410",
+            "OutputName": "Result"
+          }
+        },
+        "UUID": "6872E029-F067-5478-9A08-34786B4D0A9B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "6872E029-F067-5478-9A08-34786B4D0A9B",
+            "OutputName": "Result"
+          }
+        },
+        "WFDictionaryKey": "v4",
+        "WFGetDictionaryValueType": "Value",
+        "UUID": "45BF76FD-77AB-5360-93F0-D79C44CA8D71"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "45BF76FD-77AB-5360-93F0-D79C44CA8D71",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "UUID": "639093B8-D855-57D8-8C2A-B6F839C8B34E"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "639093B8-D855-57D8-8C2A-B6F839C8B34E",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Session",
+        "UUID": "B4E7C73E-D0E7-5729-AD76-BBBDEC813B7C"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "9316975D-8D1C-575A-8DD8-22778106F2BC",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Session"
+            }
+          }
+        },
+        "WFCondition": 101,
+        "UUID": "090C3B90-4D68-5F7B-AE05-67C7F7E94DE7"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "设备会话未确认；没有发送动作。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "EAA67EFE-6BD8-5DB0-8858-0E8BA4B9AD01"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "9316975D-8D1C-575A-8DD8-22778106F2BC",
+        "UUID": "B70E2FBF-DBB8-58E4-861C-618AA7F4BD25"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.number.random",
+      "WFWorkflowActionParameters": {
+        "WFRandomNumberMinimum": 1,
+        "WFRandomNumberMaximum": 2147483647,
+        "UUID": "DFCC30E2-A046-5022-9E09-4FB0868FDB34"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "DFCC30E2-A046-5022-9E09-4FB0868FDB34",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "UUID": "3589C35E-30C7-5747-84A1-83EBA83DFF46"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "3589C35E-30C7-5747-84A1-83EBA83DFF46",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "RandomID",
+        "UUID": "C6B1C996-A1FA-590B-9539-D5CC22A44A78"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettimebetweendates",
+      "WFWorkflowActionParameters": {
+        "WFTimeUntilFromDate": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "Variable",
+                "VariableName": "Epoch"
+              }
+            }
+          }
+        },
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "CurrentDate"
+              }
+            }
+          }
+        },
+        "WFTimeUntilUnit": "Seconds",
+        "UUID": "ECD1D40D-C582-5291-B7BB-1B7C16D14110"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.round",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "ECD1D40D-C582-5291-B7BB-1B7C16D14110",
+            "OutputName": "Result"
+          }
+        },
+        "WFRoundTo": "Ones Place",
+        "WFRoundMode": "Always Round Down",
+        "UUID": "C58129E0-D758-54BA-8E12-096598A07202"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "C58129E0-D758-54BA-8E12-096598A07202",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "RequestNow",
+        "UUID": "82DEB0DB-03A2-52EB-86E3-6C4723C6C013"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "EFDDAD92-E73A-53BC-AAC7-A20170F624C5",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "RequestNow"
+            }
+          }
+        },
+        "WFCondition": 0,
+        "WFNumberValue": 1704067200,
+        "UUID": "4FE64788-4872-5320-B3B3-08F6B31596CE"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "手机时间异常；没有发送动作。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "AEB26834-DC22-5001-89C4-71CD55C6760F"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "EFDDAD92-E73A-53BC-AAC7-A20170F624C5",
+        "UUID": "4CB08627-EA67-5CC5-8AD0-E257BBCAC8C1"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.math",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "Variable",
+            "VariableName": "RequestNow"
+          }
+        },
+        "WFMathOperation": "+",
+        "WFMathOperand": 15,
+        "UUID": "C8837112-3AA8-5D51-98BF-0558D03C9D9B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "C8837112-3AA8-5D51-98BF-0558D03C9D9B",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "ExpiryNumber",
+        "UUID": "C350E788-8CC4-5C9F-8DF5-0C2242784457"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "Variable",
+                "VariableName": "ExpiryNumber"
+              }
+            }
+          }
+        },
+        "UUID": "DB336138-F0D4-5C2B-8859-2D478CEC5CBE"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "DB336138-F0D4-5C2B-8859-2D478CEC5CBE",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Expiry",
+        "UUID": "A92F2118-332B-5653-875C-818B3FF81E0A"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.math",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "Variable",
+            "VariableName": "Expiry"
+          }
+        },
+        "WFMathOperation": "-",
+        "WFMathOperand": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "Variable",
+            "VariableName": "ExpiryNumber"
+          }
+        },
+        "UUID": "A82E5B87-DE16-5F1E-8449-052B5DBD1C7E"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "E19BE539-4D09-5841-A85B-81620F5950AA",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "ActionOutput",
+              "OutputUUID": "A82E5B87-DE16-5F1E-8449-052B5DBD1C7E",
+              "OutputName": "Result"
+            }
+          }
+        },
+        "WFCondition": 5,
+        "WFNumberValue": 0,
+        "UUID": "3DDEC0FD-29B9-5D27-93E7-D81E1890C662"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "日期格式未确认；没有发送动作。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "45B7FAC2-728B-556E-9AA2-65DFF11B1512"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "E19BE539-4D09-5841-A85B-81620F5950AA",
+        "UUID": "CB465DF9-6594-5089-BD2B-6B82A9ECD9E3"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "voice-￼-￼",
+            "attachmentsByRange": {
+              "{6, 1}": {
+                "Type": "Variable",
+                "VariableName": "RandomID"
+              },
+              "{8, 1}": {
+                "Type": "Variable",
+                "VariableName": "Expiry"
+              }
+            }
+          }
+        },
+        "UUID": "1F4E5E22-BCE2-5ED9-928D-377B7FF5CEA3"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "1F4E5E22-BCE2-5ED9-928D-377B7FF5CEA3",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "Request",
+        "UUID": "15BC9C59-3329-5990-92FF-8298070DE7DA"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼|￼|￼|￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "Variable",
+                "VariableName": "Session"
+              },
+              "{2, 1}": {
+                "Type": "Variable",
+                "VariableName": "Request"
+              },
+              "{4, 1}": {
+                "Type": "Variable",
+                "VariableName": "Expiry"
+              },
+              "{6, 1}": {
+                "Type": "Variable",
+                "VariableName": "Operation"
+              }
+            }
+          }
+        },
+        "UUID": "06F546B3-0F4D-5DCC-A6E2-5F00D7E75152"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.urlencode",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "06F546B3-0F4D-5DCC-A6E2-5F00D7E75152",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "WFEncodeMode": "Encode",
+        "UUID": "2F4BC5D1-D868-5128-91A4-79C49F7EFD9E"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": "FIXTURE_ONLY_NO_REQUEST_SENT",
+        "UUID": "9CFF35E5-DAEF-591A-A7B7-0AD708274DE1"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.repeat.count",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "027B6F1F-CBBC-5243-A925-C07F252D4615",
+        "WFRepeatCount": 25,
+        "UUID": "EA48D267-9611-5DC3-8E9E-9E00A5B53673"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.delay",
+      "WFWorkflowActionParameters": {
+        "WFDelayTime": 1,
+        "UUID": "791FB00F-3104-5CFD-BB44-2557C9305436"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "{\"v6\": \"{\\\"session\\\": \\\"FIXTURE-1\\\", \\\"request\\\": \\\"￼\\\", \\\"result\\\": \\\"￼\\\", \\\"completed_cycles\\\": ￼, \\\"total_cycles\\\": ￼}\", \"v4\": \"FIXTURE-1\"}",
+            "attachmentsByRange": {
+              "{52, 1}": {
+                "Type": "Variable",
+                "VariableName": "Request"
+              },
+              "{71, 1}": {
+                "Type": "Variable",
+                "VariableName": "FixtureResult"
+              },
+              "{98, 1}": {
+                "Type": "Variable",
+                "VariableName": "FixtureCompleted"
+              },
+              "{119, 1}": {
+                "Type": "Variable",
+                "VariableName": "FixtureTotal"
+              }
+            }
+          }
+        },
+        "UUID": "218086B8-D4BE-52DB-8F15-EBDA22E20C56"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.detect.dictionary",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "218086B8-D4BE-52DB-8F15-EBDA22E20C56",
+            "OutputName": "Result"
+          }
+        },
+        "UUID": "0B6E0BAC-B729-53A2-8B63-4D25124AAD8B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "0B6E0BAC-B729-53A2-8B63-4D25124AAD8B",
+            "OutputName": "Result"
+          }
+        },
+        "WFDictionaryKey": "v6",
+        "WFGetDictionaryValueType": "Value",
+        "UUID": "CBCBD54C-38F4-5F54-8480-0A5282B97FA9"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.detect.dictionary",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "CBCBD54C-38F4-5F54-8480-0A5282B97FA9",
+            "OutputName": "Result"
+          }
+        },
+        "UUID": "794BC1A4-3597-5627-A443-B096F32F1660"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "794BC1A4-3597-5627-A443-B096F32F1660",
+            "OutputName": "Result"
+          }
+        },
+        "WFDictionaryKey": "session",
+        "WFGetDictionaryValueType": "Value",
+        "UUID": "7EEFE840-CF06-599F-9BCA-286222C19402"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "7EEFE840-CF06-599F-9BCA-286222C19402",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "UUID": "996430AA-F643-5A60-8349-1F9526BF133B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "996430AA-F643-5A60-8349-1F9526BF133B",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "AckSession",
+        "UUID": "4733530F-97CF-5C37-B503-B335E336325B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "794BC1A4-3597-5627-A443-B096F32F1660",
+            "OutputName": "Result"
+          }
+        },
+        "WFDictionaryKey": "request",
+        "WFGetDictionaryValueType": "Value",
+        "UUID": "900729CA-3E17-5D5C-802C-C293BDFB2F58"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "900729CA-3E17-5D5C-802C-C293BDFB2F58",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "UUID": "3B85E6C3-79C6-5EB3-B034-7D990240BEE5"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "3B85E6C3-79C6-5EB3-B034-7D990240BEE5",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "AckRequest",
+        "UUID": "0669F46B-3565-5AB6-8B2F-BFA7BEFE45AA"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "794BC1A4-3597-5627-A443-B096F32F1660",
+            "OutputName": "Result"
+          }
+        },
+        "WFDictionaryKey": "result",
+        "WFGetDictionaryValueType": "Value",
+        "UUID": "58FC1250-4FB4-5E7F-A5EF-07F6B6D9FA8F"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.gettext",
+      "WFWorkflowActionParameters": {
+        "WFTextActionText": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "ActionOutput",
+                "OutputUUID": "58FC1250-4FB4-5E7F-A5EF-07F6B6D9FA8F",
+                "OutputName": "Result"
+              }
+            }
+          }
+        },
+        "UUID": "DDDBA798-6F86-5300-BED6-C8ED5D41819A"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "DDDBA798-6F86-5300-BED6-C8ED5D41819A",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "AckResult",
+        "UUID": "95C3786A-717F-5345-A1B5-F68E5355C44B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "794BC1A4-3597-5627-A443-B096F32F1660",
+            "OutputName": "Result"
+          }
+        },
+        "WFDictionaryKey": "completed_cycles",
+        "WFGetDictionaryValueType": "Value",
+        "UUID": "02005F11-2017-57F4-8160-1738DB43D735"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.math",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "02005F11-2017-57F4-8160-1738DB43D735",
+            "OutputName": "Result"
+          }
+        },
+        "WFMathOperation": "+",
+        "WFMathOperand": 0,
+        "UUID": "73BC9CBD-7BD7-58ED-A271-489259A5BA1A"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "73BC9CBD-7BD7-58ED-A271-489259A5BA1A",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "AckCompleted",
+        "UUID": "8B472CD5-ED19-5B78-A1D2-37F8A1532FB8"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.getvalueforkey",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "794BC1A4-3597-5627-A443-B096F32F1660",
+            "OutputName": "Result"
+          }
+        },
+        "WFDictionaryKey": "total_cycles",
+        "WFGetDictionaryValueType": "Value",
+        "UUID": "FCFCB83A-740F-53BC-B3E9-87A5273309E4"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.math",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "FCFCB83A-740F-53BC-B3E9-87A5273309E4",
+            "OutputName": "Result"
+          }
+        },
+        "WFMathOperation": "+",
+        "WFMathOperand": 0,
+        "UUID": "E375D862-88F7-58CA-B1D4-F7084536F145"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.setvariable",
+      "WFWorkflowActionParameters": {
+        "WFInput": {
+          "WFSerializationType": "WFTextTokenAttachment",
+          "Value": {
+            "Type": "ActionOutput",
+            "OutputUUID": "E375D862-88F7-58CA-B1D4-F7084536F145",
+            "OutputName": "Result"
+          }
+        },
+        "WFVariableName": "AckTotal",
+        "UUID": "934F05A5-2BF4-5D48-AF37-D21077926F06"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "9D1CC21E-E014-5576-8147-731414F3AC54",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckSession"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "Variable",
+                "VariableName": "Session"
+              }
+            }
+          }
+        },
+        "UUID": "E2241BC6-91ED-52B0-831D-868EADCCF41C"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckRequest"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": {
+          "WFSerializationType": "WFTextTokenString",
+          "Value": {
+            "string": "￼",
+            "attachmentsByRange": {
+              "{0, 1}": {
+                "Type": "Variable",
+                "VariableName": "Request"
+              }
+            }
+          }
+        },
+        "UUID": "8592BEB1-E346-5123-A0CC-1BF49CCEDD55"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "9A509A47-1996-5E27-862E-34C1772A239B",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckResult"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "completed",
+        "UUID": "08A7D1F8-EC82-5E29-BD51-844379610AD1"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "934A868E-5289-502B-8B31-952DDAB6B1FC",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "press",
+        "UUID": "DC591DAF-9191-510B-B924-1FCBBE1DBCA6"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "D9D52BCE-F6BC-5935-909E-C297D0ECACC3",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckCompleted"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFNumberValue": 1,
+        "UUID": "F3A876B7-C3DC-5F43-9A02-F6FABFAEF8A1"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "76FD8FFF-4AA7-5BB4-84C3-4FCE80F2DEC9",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckTotal"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFNumberValue": 1,
+        "UUID": "DF68D6ED-3031-56C8-8626-2C5B5803542F"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "按压流程完成，请确认暖气响应。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "DEF0A2E8-918A-59BC-B1A2-D0C2E4ECF41F"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "76FD8FFF-4AA7-5BB4-84C3-4FCE80F2DEC9",
+        "UUID": "898FC61A-6562-5911-8DEC-4209B9E67D30"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "D9D52BCE-F6BC-5935-909E-C297D0ECACC3",
+        "UUID": "DBF47DB7-ECCB-511B-BF9B-4EF203A992AD"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "934A868E-5289-502B-8B31-952DDAB6B1FC",
+        "UUID": "385227B0-DB2A-59F2-AAD0-932656602093"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "B240C6EA-D839-588D-946B-ABACC1F63477",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "warmest",
+        "UUID": "B8E48E09-DEA7-5F24-A024-7B1D239D5A38"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "0FC9DFEC-F6E0-5BF0-AADB-9A6668D26DEC",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckCompleted"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFNumberValue": 4,
+        "UUID": "B558BEE9-0CFE-559A-B225-4E3C42CFB852"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "B4A5C21A-40C0-5FB9-8769-450076301B98",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckTotal"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFNumberValue": 4,
+        "UUID": "63BDA202-8171-58CA-A341-64939B61D567"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "四次按压流程完成，请确认暖气实际档位。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "30E508C6-F659-5631-B14E-D5F23E4C9F57"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "B4A5C21A-40C0-5FB9-8769-450076301B98",
+        "UUID": "1B72E4F0-BA98-5E31-B87C-3CEBC67DB386"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "0FC9DFEC-F6E0-5BF0-AADB-9A6668D26DEC",
+        "UUID": "9342DABA-0C8F-5BCE-B2F5-1D1566652E18"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "B240C6EA-D839-588D-946B-ABACC1F63477",
+        "UUID": "8330FC65-D0E8-5418-9E38-44CFCFE7B07D"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "收到回执，但完成次数未匹配；本次结果未确认，没有自动重发。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "C4F89DFF-7E18-5E80-9534-C29F23EF74A6"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "9A509A47-1996-5E27-862E-34C1772A239B",
+        "UUID": "10F5B32F-520B-5131-9A31-4ABD1E3CF250"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "23F32743-5FC4-5624-AF15-DE198465E06A",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckResult"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "cancelled",
+        "UUID": "49657759-F1A6-5BC9-B990-610493F7FACA"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "本次流程已取消，余下次数不再执行；请观察摆臂位置。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "46B27CF1-CBA4-597A-9C2B-1E6DB37B1798"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "23F32743-5FC4-5624-AF15-DE198465E06A",
+        "UUID": "C54D5789-E337-55F5-AFBF-28757AA90C9C"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "92626179-8D9A-5667-B0B9-CC4C472171AB",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckResult"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "idle",
+        "UUID": "58FA5CFF-ACF4-57AC-874D-2E1C3EDF56E2"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "AB5261F7-D976-58CF-ACF6-A4B626BE76C8",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "Operation"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "cancel",
+        "UUID": "E27E3D1C-36DA-51C7-B318-308E54BB8C2A"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "当前没有进行中的动作；没有发送新的按压。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "D0A3AC9F-9DCD-5CE1-8D3D-7CF894A9AE82"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "AB5261F7-D976-58CF-ACF6-A4B626BE76C8",
+        "UUID": "1EFF3758-5BBF-508A-B05E-7A200FE77A84"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "92626179-8D9A-5667-B0B9-CC4C472171AB",
+        "UUID": "5373F268-1127-5164-8FA2-F7AF69845917"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "B123DAD7-26E8-5E56-A9C9-EC818EF1E36D",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckResult"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "busy",
+        "UUID": "E7269552-3158-5636-8A43-A08A8E56C620"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "设备正忙或冷却中，本次请求未执行，没有排队。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "414BAFB5-AD66-54DE-92A8-2DC986CF0DEC"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "B123DAD7-26E8-5E56-A9C9-EC818EF1E36D",
+        "UUID": "61185611-800D-5209-85E3-954A490BC618"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "E8FA3FB2-E697-5E5A-8346-49859008E4B2",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckResult"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "stale",
+        "UUID": "8EC72476-D271-526C-B179-3F18B9A6254C"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "本次请求或会话已过期，没有自动重发。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "28E86F70-B762-5500-8713-A617E99C690F"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "E8FA3FB2-E697-5E5A-8346-49859008E4B2",
+        "UUID": "C1C4AE39-4851-57EA-AB29-055D10C6FBED"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "CCFC40B1-1D3B-5110-AE52-38988265BEDA",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckResult"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "full",
+        "UUID": "2E3C6E12-BED1-5869-842F-15765992762F"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "短时间请求过多，本次请求未执行，没有排队。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "99107838-0CA5-5553-97E2-49C01BAF0A31"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "CCFC40B1-1D3B-5110-AE52-38988265BEDA",
+        "UUID": "6500B502-810F-5A38-8968-FA829BD6736C"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "DABB0062-A8EC-52B7-8C7E-849F2984DF7C",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckResult"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "uncalibrated",
+        "UUID": "02F47FEA-0D6E-5E22-AB01-74A67DCB1193"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "设备尚未保存有效校准，本次请求未执行。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "69A7E3CE-1DBB-5013-9ABC-D9EA2E7623E9"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "DABB0062-A8EC-52B7-8C7E-849F2984DF7C",
+        "UUID": "5B62E4BA-46AA-5988-9A1A-BEF5508DDA0F"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "1F6A0DDA-43C0-59FD-BDC3-68A9FCFE7345",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckResult"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "fault",
+        "UUID": "329F832C-0066-552E-BDB3-1728D4AE47FD"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "设备报告控制故障，请现场查看。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "D5BBD557-0407-5442-A950-FF8D55F2AF6B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "1F6A0DDA-43C0-59FD-BDC3-68A9FCFE7345",
+        "UUID": "49CA01B3-FF60-5111-A96B-F4DA8541CB2A"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 0,
+        "GroupingIdentifier": "6FDB7A17-D6FE-554D-8497-1B38879A7C84",
+        "WFInput": {
+          "Type": "Variable",
+          "Variable": {
+            "WFSerializationType": "WFTextTokenAttachment",
+            "Value": {
+              "Type": "Variable",
+              "VariableName": "AckResult"
+            }
+          }
+        },
+        "WFCondition": 4,
+        "WFConditionalActionString": "invalid",
+        "UUID": "2E4E0960-6FAB-55CA-82CA-13906F906CF4"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "本次请求无效，没有自动重发。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "7A7AD44B-4B42-5F83-888A-5E3E41622E3B"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "6FDB7A17-D6FE-554D-8497-1B38879A7C84",
+        "UUID": "38994930-B19F-5FA1-B9A5-4210615D832C"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "55A3FA8C-088A-5199-BD1B-0568C53A3CD1",
+        "UUID": "B68F40F8-A928-56AC-A682-D5FE191B5CB6"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.conditional",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "9D1CC21E-E014-5576-8147-731414F3AC54",
+        "UUID": "B9AEDEE3-7577-591C-8313-529D93320249"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.repeat.count",
+      "WFWorkflowActionParameters": {
+        "WFControlFlowMode": 2,
+        "GroupingIdentifier": "027B6F1F-CBBC-5243-A925-C07F252D4615",
+        "UUID": "ED6C4885-9D95-5D21-B72C-BAF7BD7137DB"
+      }
+    },
+    {
+      "WFWorkflowActionIdentifier": "is.workflow.actions.output",
+      "WFWorkflowActionParameters": {
+        "WFOutput": "本次结果未确认，请查看设备；没有自动重发。",
+        "WFNoOutputSurfaceBehavior": "Respond",
+        "UUID": "14C4CA15-A415-5ACA-B0F5-577584852737"
+      }
+    }
+  ],
+  "WFWorkflowImportQuestions": [],
+  "WFWorkflowTypes": [],
+  "WFQuickActionSurfaces": [],
+  "WFWorkflowHasShortcutInputVariables": true,
+  "WFWorkflowInputContentItemClasses": [
+    "WFStringContentItem"
+  ],
+  "WFWorkflowOutputContentItemClasses": [
+    "WFStringContentItem"
+  ],
+  "WFWorkflowHasOutputFallback": false
+}

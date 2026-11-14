@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-13",
+  "timezone": "Europe/London",
+  "event_local_time": "11:16:31",
+  "firmware": "10_Button_Controller-20261113-v6",
+  "idf": "5.5.5",
+  "power_condition": "Mac USB; servo red to board independent 5V header; no separate servo power supply",
+  "reported_positions_us": {
+    "release": 1000,
+    "press": 1200
+  },
+  "user_reported_failure_stage": "at 1200 or during return; webpage disconnected and board rebooted",
+  "captured_local_action_line": false,
+  "system_reset_reason": 9,
+  "system_reset_name": "ESP_RST_BROWNOUT",
+  "rom_cpu0": "0x3",
+  "rom_cpu1": "0xE",
+  "first_logged_uptime_after_reset_ms": 518,
+  "post_reset_pwm": "OFF",
+  "post_reset_calibrated": false,
+  "conclusion": "Brownout reset confirmed by device; specific voltage, source and drop location not measured",
+  "test_stopped": true,
+  "assistant_sent_actuator_commands": false,
+  "formal_single_press_verified": false,
+  "user_reported_mechanical_outcome": "Servo remained pressing at 1200; did not automatically return. User removed servo from heater button.",
+  "mechanical_contact_cleared_by_user": true,
+  "recheck_positions_after_remount": true
+}

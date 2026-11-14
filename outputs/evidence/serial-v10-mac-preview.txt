@@ -1,0 +1,421 @@
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4305
+HEALTH uptime_ms=134238 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=139239 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=144240 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4305
+HEALTH uptime_ms=149241 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4305
+HEALTH uptime_ms=154242 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=159243 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=164244 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=169245 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4305
+HEALTH uptime_ms=174246 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4305
+HEALTH uptime_ms=179247 free_heap=144384 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4306
+HEALTH uptime_ms=184249 free_heap=144380 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4305
+HEALTH uptime_ms=189250 free_heap=144380 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=194251 free_heap=144380 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=199252 free_heap=144380 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.4375 age_ms=4305
+HEALTH uptime_ms=204253 free_heap=144380 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=209254 free_heap=144380 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=214255 free_heap=144380 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=219256 free_heap=144380 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4305
+HEALTH uptime_ms=224257 free_heap=144380 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5000 age_ms=4306
+HEALTH uptime_ms=229259 free_heap=141740 min_heap=127644 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4307
+HEALTH uptime_ms=234261 free_heap=140644 min_heap=97208 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4305
+HEALTH uptime_ms=239262 free_heap=140032 min_heap=97208 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4305
+HEALTH uptime_ms=244263 free_heap=139244 min_heap=97208 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4304
+HEALTH uptime_ms=249263 free_heap=138728 min_heap=97208 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4306
+HEALTH uptime_ms=254264 free_heap=137948 min_heap=97208 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4304
+HEALTH uptime_ms=259264 free_heap=137420 min_heap=97208 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4306
+HEALTH uptime_ms=264265 free_heap=137420 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6250 age_ms=4305
+HEALTH uptime_ms=269265 free_heap=137420 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6875 age_ms=4306
+HEALTH uptime_ms=274266 free_heap=137420 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6875 age_ms=4305
+HEALTH uptime_ms=279267 free_heap=137432 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=180 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+TEMP_SETTINGS result=accepted mode=preview actual_auto=locked
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6875 age_ms=4305
+HEALTH uptime_ms=284267 free_heap=137384 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=4 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6875 age_ms=4304
+HEALTH uptime_ms=289267 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=9 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6875 age_ms=4305
+HEALTH uptime_ms=294268 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=14 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6875 age_ms=4304
+HEALTH uptime_ms=299268 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=19 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4306
+HEALTH uptime_ms=304270 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=24 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4305
+HEALTH uptime_ms=309271 free_heap=137380 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=29 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6875 age_ms=4305
+HEALTH uptime_ms=314272 free_heap=137380 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=34 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.6875 age_ms=4304
+HEALTH uptime_ms=319272 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=39 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4305
+HEALTH uptime_ms=324273 free_heap=137380 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=44 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4304
+HEALTH uptime_ms=329273 free_heap=137384 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=49 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4305
+HEALTH uptime_ms=334274 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=54 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4304
+HEALTH uptime_ms=339274 free_heap=137380 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=0 watching_low=yes low_seconds=59 fired_episode=no alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4304
+HEALTH uptime_ms=344274 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4304
+HEALTH uptime_ms=349274 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4306
+HEALTH uptime_ms=354276 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4304
+HEALTH uptime_ms=359276 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.7500 age_ms=4305
+HEALTH uptime_ms=364276 free_heap=137388 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=ON phase=settling calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.8125 age_ms=4598
+HEALTH uptime_ms=369569 free_heap=135096 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=50 duty=3277 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.8125 age_ms=4264
+HEALTH uptime_ms=374570 free_heap=137208 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.8125 age_ms=4537
+HEALTH uptime_ms=379570 free_heap=137196 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.8125 age_ms=4536
+HEALTH uptime_ms=384571 free_heap=137196 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.8125 age_ms=4537
+HEALTH uptime_ms=389571 free_heap=137196 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.8750 age_ms=4536
+HEALTH uptime_ms=394571 free_heap=136280 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4537
+HEALTH uptime_ms=399572 free_heap=137200 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4537
+HEALTH uptime_ms=404573 free_heap=136288 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4536
+HEALTH uptime_ms=409574 free_heap=137200 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4535
+HEALTH uptime_ms=414574 free_heap=137208 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4536
+HEALTH uptime_ms=419575 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4536
+HEALTH uptime_ms=424575 free_heap=137200 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4537
+HEALTH uptime_ms=429576 free_heap=137200 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4536
+HEALTH uptime_ms=434576 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4537
+HEALTH uptime_ms=439578 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4535
+HEALTH uptime_ms=444578 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4537
+HEALTH uptime_ms=449579 free_heap=137200 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4535
+HEALTH uptime_ms=454579 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4537
+HEALTH uptime_ms=459580 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4536
+HEALTH uptime_ms=464580 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4537
+HEALTH uptime_ms=469581 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4535
+HEALTH uptime_ms=474581 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4538
+HEALTH uptime_ms=479583 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4536
+HEALTH uptime_ms=484583 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4537
+HEALTH uptime_ms=489584 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4535
+HEALTH uptime_ms=494584 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4536
+HEALTH uptime_ms=499585 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4536
+HEALTH uptime_ms=504585 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4536
+HEALTH uptime_ms=509586 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.9375 age_ms=4535
+HEALTH uptime_ms=514586 free_heap=137204 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4537
+HEALTH uptime_ms=519587 free_heap=137196 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4538
+HEALTH uptime_ms=524589 free_heap=137188 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4536
+HEALTH uptime_ms=529590 free_heap=137208 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4535
+HEALTH uptime_ms=534590 free_heap=137196 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4536
+HEALTH uptime_ms=539591 free_heap=136852 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4535
+HEALTH uptime_ms=544591 free_heap=137208 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)
+STATUS version=13_Temperature_Controller-20261113-v10 pwm=OFF phase=completed calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=21.0000 age_ms=4537
+HEALTH uptime_ms=549592 free_heap=137208 min_heap=97136 reset_reason=1
+TEMP_CONTROL mode=preview preview_count=1 watching_low=no low_seconds=0 fired_episode=yes alert_c10=220 alert_minutes=1 boost_c10=220 boost_minutes=1 press_count=4 cooldown_minutes=30 actual_auto=locked
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=1000 hz=0 duty=0 (register only)

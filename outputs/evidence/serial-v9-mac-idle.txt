@@ -1,0 +1,19 @@
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=430155007FFF0C1044 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2202 wifi_status=3
+STATUS version=12_Voice_Controller-20261113-v9 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.1875 age_ms=4306
+HEALTH uptime_ms=199299 free_heap=144524 min_heap=127728 reset_reason=1
+BATCH_STATUS completed_cycles=0 total_cycles=0
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=430155007FFF0C1044 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2204 wifi_status=3
+STATUS version=12_Voice_Controller-20261113-v9 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.1250 age_ms=4306
+HEALTH uptime_ms=204301 free_heap=144524 min_heap=127728 reset_reason=1
+BATCH_STATUS completed_cycles=0 total_cycles=0
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=420155007FFF0C1007 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2204 wifi_status=3
+STATUS version=12_Voice_Controller-20261113-v9 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.1250 age_ms=4306
+HEALTH uptime_ms=209303 free_heap=144524 min_heap=127728 reset_reason=1
+BATCH_STATUS completed_cycles=0 total_cycles=0
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=420155007FFF0C1007 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2204 wifi_status=3

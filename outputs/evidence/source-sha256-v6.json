@@ -1,0 +1,17 @@
+{
+  "network_secrets.example.h": "1a9a165346b71e0772b937edb264b02b5d6488e0631bf7084ed4dff4709c3c56",
+  "10_Button_Controller.ino": "df542c264fd381169c9b11ae4e3950b1d4bce64af3a27a01062201ab126ebdc0",
+  "button_control.h": "bfec3d85a81407bbea70dcaf4d63d3516bd4c856c034d88d2d609a0e8d1e981f",
+  "temperature_sensor.h": "7431b875ab984c85d2f40809088dae77fe753d01e84bf41ec8d26b533b46d142",
+  "temperature_policy.h": "7d42ce06d26420431b7de4d0790a9af18da8ce09108cccbfb7395a131db64f35",
+  "blynk_secrets.example.h": "405e4f4fb9c58f0f10ad19609ce3aeedf501c3c036d6ca98e6e08dd2d4275baa",
+  "request_policy.h": "70b8d44e9c461c47c69685bbc52b5135b378529c04be8185a4b189dcd6b45692",
+  "web_page.h": "9276c7abd552feeefc80a94e5a14f197f19b7df8d846a0f8925005527c43057e",
+  "boot_diagnostics.h": "92fec939a693f9d1bf236a0aa6cca23e95c365b7714331379cf2f363dd9adf8d",
+  "main.cpp": "47d889cf075862ec31fd0026bfc6ac257a21c309caf3b9b29218a874c5391c97",
+  "tests/integration_test.cpp": "1a8c0c9181b4b2a833a488b562c496f72a5bd0a2101177ce50d43734106dbf8a",
+  "tests/temperature_test.cpp": "5dcc0f18115d6d74dd237f16f5ac23f3320b948c47133ba85d5867080e0d41c1",
+  "tests/page_behavior_test.mjs": "f4385c87906b180842e7c8c399d41bcf2a3ddcd71eaaaf7b77a6e1b01d0eeef2",
+  "tests/control_test.cpp": "67fd00c81e0f9a2d4a06a55853dff81454c1e2c63c31c8dc9172bfce77a23cfd",
+  "tests/request_test.cpp": "27b2d1526b7af50a70d525ddc74285fd0bd58275bcb7935d3ce297ca25445a25"
+}

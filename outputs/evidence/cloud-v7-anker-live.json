@@ -1,0 +1,19 @@
+{
+  "observed_utc": "2026-11-13T11:43:28.290279+00:00",
+  "online": {
+    "status": 200,
+    "value": "true"
+  },
+  "v3": {
+    "status": 200,
+    "value": "按压流程完成 · 保存位置 1000/1200μs · 启动：系统记录为欠压复位 · 上报时运行 151 秒 · 测量年龄 1 秒"
+  },
+  "v4": {
+    "status": 200,
+    "value": "B80E27C7A3F6F5ED-1"
+  },
+  "v6": {
+    "status": 200,
+    "value": "{\"session\":\"B80E27C7A3F6F5ED\",\"request\":\"B80E27C7A3F6F5ED-mwewo0zq-2-bsnjv5u7kwp-36019\",\"result\":\"completed\"}"
+  }
+}

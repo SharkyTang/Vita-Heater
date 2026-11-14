@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-13",
+  "firmware": "10_Button_Controller-20261113-v7",
+  "calibration": {
+    "release_us": 1000,
+    "press_us": 1200,
+    "saved_in_nvs_verified": true,
+    "evidence": "serial-v7-confirmed-profile.txt and cloud after power change"
+  },
+  "mechanical_correction": "User moved the whole servo away from the heater; servo horn remained fitted and its angle was not changed. User explicitly retains 1000/1200 without recalibrating.",
+  "test_condition": "Anker powering whole ESP32 board over single USB; servo still fed by board 5V header, clear of heater button",
+  "user_observation": "One main-page press completed full outward and return movement; completion displayed; user noticed no reboot",
+  "cloud_evidence": {
+    "online": true,
+    "boot_prefix": "B80E27C7A3F6F5ED",
+    "completed_receipt_matches_boot": true,
+    "reported_uptime_seconds": [
+      31,
+      151
+    ],
+    "same_boot_after_completion": true
+  },
+  "boot_reset_reason": 9,
+  "reset_reason_scope": "Reason 9 predates current boot; source/timing relative to power switching not established. It does not by itself mean the completed request rebooted.",
+  "acceptance": "One unloaded single-cycle workflow confirmed; heater loaded behavior and long-run power reliability remain unverified",
+  "assistant_sent_actuator_commands": false,
+  "blynk_mobile_data_test": {
+    "user_observation": "WiFi off, mobile data, Blynk V1 once: full return, no reboot noticed",
+    "cloud_online": true,
+    "cloud_boot": "B80E27C7A3F6F5ED-1",
+    "receipt_session": "B80E27C7A3F6F5ED-1",
+    "request": "v1-0005a978-59d48a49",
+    "result": "completed",
+    "reported_uptime_seconds": 374,
+    "observed_utc": "2026-11-13T11:46:51.648333+00:00"
+  },
+  "initial_cloud_sample_freshness": "Initial 54A sample did not establish a fresh Anker baseline and is not used to timestamp the brownout."
+}

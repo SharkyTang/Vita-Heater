@@ -1,0 +1,42 @@
+{
+  "version": "11_Batch_Controller-20261113-v8",
+  "prepared_utc": "2026-11-13T12:21:55.449547+00:00",
+  "uploaded": false,
+  "device_version": "10_Button_Controller-20261113-v7",
+  "physical_actions_sent": 0,
+  "physical_batch_test": "pending",
+  "heater_loaded_test": "pending_power_cable",
+  "preserved_v7_manifest_verified": true,
+  "release_us": 1000,
+  "press_us": 1200,
+  "local_operation": "warmest",
+  "cycles": 4,
+  "intermission_ms": 2000,
+  "cloud_v8_firmware_handler": true,
+  "cloud_v8_datastream_and_widget_configured": false,
+  "siri_v5": "unchanged_single",
+  "temperature_auto_press": false,
+  "offline_checks": {
+    "single": 364,
+    "batch": 1079,
+    "profile": 246,
+    "temperature": 2234,
+    "cloud_buffer": 72,
+    "main_flow": 57,
+    "page": 51,
+    "integration_scenarios": 5,
+    "integration_races": 16
+  },
+  "compile": {
+    "passed": true,
+    "program_bytes": 1091237,
+    "program_max_bytes": 1310720,
+    "global_ram_bytes": 51428,
+    "free_ram_bytes": 276252
+  },
+  "boundaries": [
+    "host tests simulate clock/GPIO and do not validate FreeRTOS timing, physical waveform or load",
+    "completed cycles describe software return-and-settle sequences, not heater acknowledgement",
+    "reboot never resumes a batch; power loss cannot guarantee release"
+  ]
+}

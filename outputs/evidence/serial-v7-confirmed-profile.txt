@@ -1,0 +1,20 @@
+STATUS version=10_Button_Controller-20261113-v7 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=59212 free_heap=144740 min_heap=128068 reset_reason=1
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=490155007FFF0C10E8 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2189 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v7 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=64214 free_heap=144740 min_heap=128068 reset_reason=1
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=490155007FFF0C10E8 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2189 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v7 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=69217 free_heap=144740 min_heap=128068 reset_reason=1
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=490155007FFF0C10E8 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2192 wifi_status=3
+STATUS version=10_Button_Controller-20261113-v7 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=20.5625 age_ms=4306
+HEALTH uptime_ms=74219 free_heap=144716 min_heap=128068 reset_reason=1
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+SENSOR mode=broadcast lastROM=285DC2090003245F lastRaw=490155007FFF0C10E8 crc=1 async=1 parasite=0 firstBusy=0 busySeen=0 req_us=2189 wifi_status=3

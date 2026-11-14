@@ -1,0 +1,45 @@
+cloud buffer: 72 checks passed; V3 complete=145, fault=223, V6 max receipt=147, V5 inbound=166 bytes including parameter overhead
+confirmed profile: 246 checks passed
+control: 364 checks passed
+integration: shared-mutex simultaneous sources, no queue, duplicate rejection, disconnected return passed
+request envelope checks passed (duplicate, stale, saturation, rollover)
+temperature policy: 2234 checks passed
+ok - load and polling only read; no startup or lifecycle movements
+ok - initial commands discarded until state arrives
+ok - uncalibrated normal press disabled but calibration available
+ok - explicit press includes unique session request and never auto retries
+ok - simultaneous clicks discard extra intent without a queue
+ok - busy and cooldown refuse presses
+ok - cancel is manual and remains available during return
+ok - pulse starts empty and invalid or out of range cannot move
+ok - marking requires calibration at settled position
+ok - save requires current two-point marks, distinct points and PWM stopped
+ok - action error leaves no queued command and only queries state
+ok - offline poll disables all movement until new state
+ok - different session permanently expires page
+ok - 403 cannot allow a fresh action
+ok - mismatched request cannot be called completed
+ok - only matched completed is described as this request completed
+ok - older poll cannot roll back action state
+ok - fault and invalid temperature are explicit
+ok - expired local state only reads without sending or retrying actions
+ok - missing device time refuses actions and expiry wraps uint32
+ok - press point requires this calibration round release point
+ok - cooldown disables input and all jog buttons without sending
+ok - typing alone never moves and invalid values have a visible explanation
+ok - polling cannot erase an action failure while uncalibrated
+ok - stale full and invalid failures use helpful Chinese descriptions
+ok - accepted jog notice survives state polling and explains 15 second lease
+ok - calibration expiry transition explains return without renewing or erasing action notice
+ok - manual cancellation is not described as a 15 second expiry
+ok - constant calibration hints include conversion and small visible movement
+ok - brownout reason is displayed separately without creating an action
+ok - ordinary startup reasons stay in calibration diagnostics
+ok - reset display uses device text and does not assume a single fault cause
+ok - boot rendering preserves offline status and notice
+ok - new boot reason can be seen while old session remains expired
+ok - missing or malformed diagnostic fields never invent a cause or uptime
+ok - saved calibration is readable at first load without sending an action
+ok - saved calibration notice never overwrites a later action error
+ok - saved notice requires valid device calibration values
+38/38 embedded page behavior tests passed
