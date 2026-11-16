@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-16",
+  "browser": "ChatGPT in-app browser",
+  "viewports": [
+    {
+      "width": 440,
+      "height": 832,
+      "dpr": 1
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 1
+    }
+  ],
+  "fixture_only": true,
+  "device_actions_sent": 0,
+  "console_warnings_or_errors_at_final_check": [],
+  "broken_visible_images_at_final_check": [],
+  "primary_interactions": [
+    "three tabs",
+    "numeric draft across tabs",
+    "immediate mode save retaining numeric draft",
+    "cross-tab four-cycle cancellation",
+    "language",
+    "theme",
+    "chart expand",
+    "empty history",
+    "advanced interval editor"
+  ],
+  "qa_result": "passed"
+}

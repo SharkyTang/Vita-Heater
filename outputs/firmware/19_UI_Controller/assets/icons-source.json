@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/tabler/tabler-icons",
+  "revision": "85e870dbe8680c2d6deefd062122d30ef1544a41",
+  "icons": [
+    "home",
+    "settings",
+    "adjustments",
+    "bolt",
+    "world",
+    "moon",
+    "sun",
+    "temperature",
+    "clock",
+    "bell",
+    "stack-2",
+    "player-play",
+    "info-circle",
+    "arrow-left",
+    "chevron-right",
+    "chevron-down",
+    "arrows-maximize",
+    "snowflake",
+    "cloud",
+    "plug-connected",
+    "device-floppy",
+    "x",
+    "check"
+  ],
+  "license": "MIT"
+}

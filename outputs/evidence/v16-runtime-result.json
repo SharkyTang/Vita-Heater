@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-16",
+  "version": "19_UI_Controller-20261116-v16",
+  "uploaded": true,
+  "flash_hash_verified": true,
+  "host_tests_passed": true,
+  "browser_qa": "passed using labeled preview fixtures",
+  "esp32_compile_passed": true,
+  "program_bytes": 1170741,
+  "globals_bytes": 63244,
+  "saved_mode_after_upload": "off",
+  "runtime_mode_after_upload": "off",
+  "pwm_after_upload": "off",
+  "numeric_parameters_preserved": {
+    "alert_c10": 192,
+    "alert_minutes": 1,
+    "boost_c10": 190,
+    "boost_minutes": 1,
+    "press_count": 4,
+    "cooldown_minutes": 10
+  },
+  "positions_preserved": {
+    "release_us": 1000,
+    "press_us": 1200
+  },
+  "history_first_device_observation": {
+    "points": 1,
+    "recorded_seconds": 23,
+    "ram_bytes": 11560
+  },
+  "history_24h_real_duration_verified": false,
+  "iphone_acceptance": {
+    "status": "passed",
+    "user_confirmation": "全都正常",
+    "power": "Anker long USB cable",
+    "checks": [
+      "three pages and live temperature",
+      "growing real temperature history",
+      "single full round trip",
+      "four full round trips",
+      "progress and cancel control visible after switching to Settings",
+      "immediate auto-mode switch saved successfully"
+    ]
+  },
+  "physical_action_requests_sent_by_assistant": 0,
+  "remote_settings_writes_by_assistant": 0,
+  "monitors_closed": true,
+  "runtime_mode_after_acceptance": "on",
+  "saved_mode_after_acceptance": "on",
+  "post_acceptance_cloud_receipt": {
+    "session": "CF17AE84EDBD187E",
+    "request": "CF17AE84EDBD187E-mwjaqrg0-3-sl7ux98s2do-124771",
+    "result": "completed",
+    "completed_cycles": 4,
+    "total_cycles": 4
+  },
+  "post_acceptance_cloud_session": "CF17AE84EDBD187E-1",
+  "numeric_parameters_source": "Serial baseline and upload readback; browser mode switch preserves the stored numbers. Full numeric configuration is not exposed by cloud.",
+  "real_cancel_action_repeated_on_iphone": false,
+  "cancellation_validation": "Host regression and browser simulated cross-tab cancellation passed; iPhone user verified availability during actual four-cycle motion.",
+  "long_term_reliability_verified": false
+}

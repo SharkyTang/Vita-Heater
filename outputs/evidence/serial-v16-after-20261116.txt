@@ -1,0 +1,35 @@
+STATUS version=19_UI_Controller-20261116-v16 pwm=OFF phase=idle calibrated=yes WiFi=down Blynk=down DS18B20 rom=285DC2090003245F valid=no error=awaiting_conversion
+HEALTH uptime_ms=4324 free_heap=180812 min_heap=165004 reset_reason=1
+HISTORY_STATUS points=1 recorded_seconds=3 ram_bytes=11560; RAM-only history
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=192 alert_minutes=1 boost_c10=190 boost_minutes=1 press_count=4 cooldown_minutes=10 actual_auto=available
+AUTO_RESUME saved_mode=off runtime_mode=off state=restored wait_seconds=597 pending=no
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=19_UI_Controller-20261116-v16 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=19.1250 age_ms=4263
+HEALTH uptime_ms=9324 free_heap=130420 min_heap=114660 reset_reason=1
+HISTORY_STATUS points=1 recorded_seconds=8 ram_bytes=11560; RAM-only history
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=192 alert_minutes=1 boost_c10=190 boost_minutes=1 press_count=4 cooldown_minutes=10 actual_auto=available
+AUTO_RESUME saved_mode=off runtime_mode=off state=restored wait_seconds=410 pending=no
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=19_UI_Controller-20261116-v16 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=19.1250 age_ms=4301
+HEALTH uptime_ms=14324 free_heap=132412 min_heap=114660 reset_reason=1
+HISTORY_STATUS points=1 recorded_seconds=13 ram_bytes=11560; RAM-only history
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=192 alert_minutes=1 boost_c10=190 boost_minutes=1 press_count=4 cooldown_minutes=10 actual_auto=available
+AUTO_RESUME saved_mode=off runtime_mode=off state=restored wait_seconds=405 pending=no
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=19_UI_Controller-20261116-v16 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=19.1250 age_ms=4304
+HEALTH uptime_ms=19326 free_heap=132412 min_heap=114660 reset_reason=1
+HISTORY_STATUS points=1 recorded_seconds=18 ram_bytes=11560; RAM-only history
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=192 alert_minutes=1 boost_c10=190 boost_minutes=1 press_count=4 cooldown_minutes=10 actual_auto=available
+AUTO_RESUME saved_mode=off runtime_mode=off state=restored wait_seconds=400 pending=no
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=19_UI_Controller-20261116-v16 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=19.1250 age_ms=4303
+HEALTH uptime_ms=24328 free_heap=132412 min_heap=114660 reset_reason=1
+HISTORY_STATUS points=1 recorded_seconds=23 ram_bytes=11560; RAM-only history
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=192 alert_minutes=1 boost_c10=190 boost_minutes=1 press_count=4 cooldown_minutes=10 actual_auto=available
+AUTO_RESUME saved_mode=off runtime_mode=off state=restored wait_seconds=395 pending=no
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)

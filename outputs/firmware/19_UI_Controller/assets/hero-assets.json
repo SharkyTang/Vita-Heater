@@ -1,0 +1,22 @@
+{
+  "light": {
+    "path": "/private/tmp/vita-heater-v16-ui/assets/hero-light.webp",
+    "bytes": 5236,
+    "width": 900,
+    "height": 420,
+    "source": "/Users/shaoqitang/.codex/generated_images/01a1e46a-88bf-72f2-a923-de8fc4f621b3/exec-13952375-7a39-4cc1-a102-6cb9e548afda.png",
+    "source_width": 1836,
+    "source_height": 857,
+    "processing": "cwebp raster resize and compression only; q86 m6"
+  },
+  "dark": {
+    "path": "/private/tmp/vita-heater-v16-ui/assets/hero-dark.webp",
+    "bytes": 6278,
+    "width": 900,
+    "height": 420,
+    "source": "/Users/shaoqitang/.codex/generated_images/01a1e46a-88bf-72f2-a923-de8fc4f621b3/exec-62ea5683-36d1-4480-997c-3a825f42cfcb.png",
+    "source_width": 1836,
+    "source_height": 857,
+    "processing": "cwebp raster resize and compression only; q86 m6"
+  }
+}

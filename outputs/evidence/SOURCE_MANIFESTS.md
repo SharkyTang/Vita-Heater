@@ -29,3 +29,11 @@ v14更新：`source-sha256-v14.json`对应17目录，`delivery-sha256-v14-202611
 ## v15 GitHub 发布
 
 本次提交保留此前版本与历史快照，发布18_Repeat_Boost及连续两批现场验收，并更新两份README。`publication-source-sha256-v15-20261116.json`记录本次暂存固件文件的Git字节；`github-publication-v15-20261116.json`记录发布审计。`publication-host-tests-v15-20261116.txt`来自不含私有配置的暂存内容导出，在导出副本运行v15离线检查。本次README更新不改写此前交付快照；Git发布不重刷设备或触发动作。
+
+## v16 三页界面
+
+`source-sha256-v16.json`对应独立19_UI_Controller的公开源码、原始/生成离线素材、打包工具和测试。`web_page.h`为规范页面，`tools/build_ui.py`确定性生成小HTML头及gzip静态资源；打包检查验证等价。18/v15原源清单保持一致；私有头与构建二进制不在清单中。`delivery-sha256-v16-20261116.json`为本次文档、源码和验收快照，旧快照不改写。预览截图明确使用测试数据，实机历史另以串口与用户观察记录。
+
+## v16 GitHub 发布
+
+本次发布v16三页界面、RAM历史、素材/打包工具、主机检查和手机验收；README增加明确标为演示数据的三页预览，视觉核对清单补记已完成的实机验收。旧交付快照不改写。`publication-source-sha256-v16-20261116.json`记录本次暂存固件Git字节；`github-publication-v16-20261116.json`记录发布审计；`publication-host-tests-v16-20261116.txt`来自不含私有配置的暂存内容导出。素材来源元数据保留生成时的本机路径作为历史来源记录，重编译仅依赖仓库内素材；不要求这些本机生成路径存在。本次Git发布不刷机、不发送设备或云端动作。

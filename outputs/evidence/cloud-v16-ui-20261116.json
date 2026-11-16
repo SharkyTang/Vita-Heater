@@ -1,0 +1,19 @@
+{
+  "read_only": true,
+  "action_requests_sent": 0,
+  "settings_writes_sent": 0,
+  "mode_save_and_ui_acceptance_confirmed_by_user": true,
+  "records": [
+    {
+      "utc": "2026-11-16T13:27:12.669351+00:00",
+      "status": 200,
+      "values": {
+        "v2": 19.625,
+        "v3": "按压流程完成 · 四次连按已完成 4/4 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 136 秒 · 测量年龄 1 秒 · 补按间隔保护：等待结束后重新检测低温 · 保存模式 on · 恢复等待 209秒",
+        "v4": "CF17AE84EDBD187E-1",
+        "v6": "{\"session\":\"CF17AE84EDBD187E\",\"request\":\"CF17AE84EDBD187E-mwjaqrg0-3-sl7ux98s2do-124771\",\"result\":\"completed\",\"completed_cycles\":4,\"total_cycles\":4}",
+        "v7": "1794835567"
+      }
+    }
+  ]
+}

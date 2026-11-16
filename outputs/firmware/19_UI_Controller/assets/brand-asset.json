@@ -1,0 +1,15 @@
+{
+  "path": "/private/tmp/vita-heater-v16-ui/assets/brand-heater.webp",
+  "bytes": 6722,
+  "width": 256,
+  "height": 256,
+  "alpha": true,
+  "source": "/Users/shaoqitang/.codex/generated_images/01a1e46a-88bf-72f2-a923-de8fc4f621b3/exec-5e2e3876-b8ae-4a1d-93ac-3823ab851ac1.png",
+  "processing": "cwebp resize and WebP compression q92; no redrawing",
+  "alpha_bbox": [
+    47,
+    69,
+    211,
+    185
+  ]
+}

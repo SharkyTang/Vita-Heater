@@ -2,9 +2,23 @@
 
 用 ESP32、舵机和 DS18B20 温度传感器，为现有暖气的实体按钮增加手机控制、Siri、低温提醒和自动补按。舵机模拟手指按动向上按钮，不改动暖气内部电路。
 
-当前安装版本：**v15 · `18_Repeat_Boost-20261116-v15`**（2026-11-16）。单次、四次连按和 Siri 已由用户完成安装验收；设备使用 Anker 长 USB 线供电，舵机已固定使用。
+当前安装版本：**v16 · `19_UI_Controller-20261116-v16`**（2026-11-16）。本版iPhone三页、单次/四次动作及即时开关已由用户验收；Siri沿用此前已验收入口，本轮未重新做Siri验收。设备使用Anker长USB线供电，舵机已固定使用。
 
-## v15 本次修复
+## v16 三页界面与温度曲线
+
+按选定参考图重做首页／设置／高级：支持默认中英双语、纯中文/英文、跟随系统或手动深浅色。首页开关立即保存模式，数字参数保持共享草稿并手动保存。校准、动作回执与跨页取消保留。
+
+新增设备RAM中24小时温度历史，每分钟均值、缺测断线，关闭网页也继续记录；重启清空并从真实数据重新累计。用户已在Anker供电的iPhone上确认三页、单次/四次及开关正常。完整24小时实机时长尚未积满。[界面与验收](outputs/docs/三页界面与温度曲线验收.md) · [视觉核对](design-qa.md)
+
+三页预览使用浏览器演示数据，**不代表设备当前温度**；设备页面只展示真实采样。
+
+| 首页 | 设置 | 高级 |
+| --- | --- | --- |
+| ![v16首页演示](outputs/evidence/ui-v16/home-final.jpg) | ![v16设置演示](outputs/evidence/ui-v16/settings-final.jpg) | ![v16高级演示，可继续下滑](outputs/evidence/ui-v16/advanced-final.jpg) |
+
+高级页保留完整校准保存流程，可继续下滑查看全部基础参数。
+
+## v15 历史修复：低温循环补按
 
 修复低温自动补按只能触发一批的问题。旧规则要求温度先回升到阈值＋1℃才能解锁；现在每次最短间隔结束后，都会重新累计完整的连续低温时间，持续偏低或再次降温均可触发下一批。
 
@@ -14,6 +28,8 @@ Anker 现场使用临时 **22℃／1分钟／4次／间隔10分钟** 连续验�
 
 | 功能 | 当前行为与验证 |
 | --- | --- |
+| 三页界面 | 默认双语、语言/主题切换、即时模式开关；浏览器核对和iPhone现场验收通过 |
+| 24小时曲线 | 设备每分钟记录、缺测留空、重启清空；实机已开始采集，未等待完整24小时 |
 | 按一下 | 按下、退回并停止 PWM；本地页面和 Blynk 均可操作，安装带载验收通过 |
 | 一键最暖 | 重复四次完整的“按下→退回”，轮间停 PWM 2 秒；空载 4/4 回执和用户安装带载验收通过 |
 | Siri | 查询室温、暖气按一下、暖气最暖、暖气停止本次动作；iPhone 查询和用户动作验收通过 |
@@ -40,7 +56,7 @@ Anker 现场使用临时 **22℃／1分钟／4次／间隔10分钟** 连续验�
 | 低温提醒 | 严格低于 **19.2℃**，连续 **1 分钟**；推送每小时最多一次 |
 | 保存位置 | 松开 **1000 μs**／按下 **1200 μs**，仅适用于当前机构 |
 
-温度、时间和次数可在本地页面修改。新配置未保存时不会生效；模式可选关闭、试运行或实际补按。试运行只记录计划，不驱动舵机。提醒独立于补按模式，关闭补按仍可提醒。全新未配置的 v15 默认提醒为 18℃／10 分钟、补按为 18℃／5 分钟／4 次／10 分钟，模式关闭。
+温度、时间和次数在设置或高级页修改，点击保存后生效。自动开关和关闭／试运行／实际补按选择会立即保存模式，使用设备已保存的数字参数。试运行只记录计划，不驱动舵机。提醒独立于补按模式，关闭补按仍可提醒。全新未配置的 v16 默认提醒为 18℃／10 分钟、补按为 18℃／5 分钟／4 次／10 分钟，模式关闭。
 
 **低温会重复补按，每次都遵守间隔和完整持续时间。** 按当前正式参数：低于 19℃连续 1 分钟后按 4 次；随后等待 10 分钟，再重新观察低温满 1 分钟，仍低于 19℃就再按 4 次。温度不需要先回升到 20℃。无效、过期或回到阈值及以上的读数会中断连续计时；等待期间的数据不会提前计入。取消只结束本次动作，要持续停用请选择关闭并保存。
 
@@ -48,7 +64,7 @@ Anker 现场使用临时 **22℃／1分钟／4次／间隔10分钟** 连续验�
 
 ## 使用入口
 
-手机连接设备的 `ESP32-Servo` Wi-Fi，访问 `http://192.168.4.1/`。页面提供按一下、四次连按、取消退回、位置校准及温度设置。动作接口只接受设备自身 AP 上的请求；远程控制使用 Blynk。
+手机连接设备的 `ESP32-Servo` Wi-Fi，访问 `http://192.168.4.1/`。页面通过底部导航提供首页、设置和高级三页，包含真实曲线、按压、取消、校准及温度设置。动作接口只接受设备自身 AP 上的请求；远程控制使用 Blynk。
 
 Blynk 主要通道如下，网页和手机 App 的控件布局分别配置：
 
@@ -99,19 +115,19 @@ cd Vita-Heater
 不需要真实凭据，不连接串口或发送云端动作：
 
 ```sh
-python3 outputs/firmware/18_Repeat_Boost/tests/run_checks.py
+python3 outputs/firmware/19_UI_Controller/tests/run_checks.py
 ```
 
-覆盖单次与批次控制、语音请求、测温、温度规则、模式持久化、旧记录与 10 分钟间隔、主程序设置流程、云缓冲及嵌入网页。[v15 主机结果](outputs/evidence/host-tests-v15.txt) · [v15 编译结果](outputs/evidence/compile-v15.txt) · [v15 上传校验](outputs/evidence/upload-v15.txt)
+覆盖单次与批次控制、语音请求、测温、温度规则、模式持久化、旧记录与 10 分钟间隔、主程序设置流程、云缓冲及嵌入网页。[v16 主机结果](outputs/evidence/host-tests-v16.txt) · [v16 编译结果](outputs/evidence/compile-v16.txt) · [v16 上传校验](outputs/evidence/upload-v16.txt)
 
 ### 配置与编译
 
 在当前固件目录创建本机私有头文件，并分别填入自己的 AP 密码、联网 Wi-Fi 和 Blynk 设备信息：
 
 ```sh
-cp outputs/firmware/18_Repeat_Boost/ap_secrets.example.h outputs/firmware/18_Repeat_Boost/ap_secrets.h
-cp outputs/firmware/18_Repeat_Boost/network_secrets.example.h outputs/firmware/18_Repeat_Boost/network_secrets.h
-cp outputs/firmware/18_Repeat_Boost/blynk_secrets.example.h outputs/firmware/18_Repeat_Boost/blynk_secrets.h
+cp outputs/firmware/19_UI_Controller/ap_secrets.example.h outputs/firmware/19_UI_Controller/ap_secrets.h
+cp outputs/firmware/19_UI_Controller/network_secrets.example.h outputs/firmware/19_UI_Controller/network_secrets.h
+cp outputs/firmware/19_UI_Controller/blynk_secrets.example.h outputs/firmware/19_UI_Controller/blynk_secrets.h
 ```
 
 AP 密码须为 8–63 字节。真实配置由 `.gitignore` 排除，不要填进示例文件、README 或截图。构建产物也可能含凭据，应留在忽略的 `work/` 中。
@@ -119,20 +135,22 @@ AP 密码须为 8–63 字节。真实配置由 `.gitignore` 排除，不要填�
 ```sh
 arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
 arduino-cli core install esp32:esp32@3.3.12 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
-arduino-cli compile --fqbn esp32:esp32:esp32 --libraries outputs/firmware/.dependencies --build-path work/build-v15 outputs/firmware/18_Repeat_Boost
+python3 outputs/firmware/19_UI_Controller/tools/build_ui.py
+arduino-cli compile --fqbn esp32:esp32:esp32 --libraries outputs/firmware/.dependencies --build-path work/build-v16 outputs/firmware/19_UI_Controller
 ```
 
 macOS 安装 Arduino IDE 后，也可使用它内置的 Arduino CLI。上传前先保存补按关闭，等待动作结束；根据 `arduino-cli board list` 确认实际 ESP32 端口，不用其他电脑的历史端口名。当前模式会跨重启恢复，使用 Mac 调试时应保持补按关闭，恢复 Anker 供电后再按需启用。
 
 ```sh
-arduino-cli upload --fqbn esp32:esp32:esp32 --port /dev/cu.YOUR_ESP32_PORT --input-dir work/build-v15 outputs/firmware/18_Repeat_Boost
+arduino-cli upload --fqbn esp32:esp32:esp32 --port /dev/cu.YOUR_ESP32_PORT --input-dir work/build-v16 outputs/firmware/19_UI_Controller
 ```
 
 ## 版本与文档
 
 | 目录 | 版本与用途 |
 | --- | --- |
-| `outputs/firmware/18_Repeat_Boost/` | **v15 当前版**：冷却后完整检测低温，可反复自动补按，无需回升 1℃ |
+| `outputs/firmware/19_UI_Controller/` | **v16 当前版**：三页界面、离线素材、即时模式开关与RAM温度历史 |
+| `outputs/firmware/18_Repeat_Boost/` | v15：冷却后完整检测低温，可反复自动补按，无需回升 1℃ |
 | `outputs/firmware/17_Interval_10Min/` | v14：正常及恢复间隔支持 10 分钟，旧记录按当前保存值重算；仍为每轮低温一次 |
 | `outputs/firmware/16_Resume_10Min/` | v13：未知历史启动保护 10 分钟，正常间隔仍至少 30 分钟 |
 | `outputs/firmware/15_Auto_Resume/` | v12：保存并恢复模式，启动保护 30 分钟 |
