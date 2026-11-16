@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-16",
+  "version": "18_Repeat_Boost-20261116-v15",
+  "uploaded": true,
+  "flash_hash_verified": true,
+  "host_tests_passed": true,
+  "esp32_compile_passed": true,
+  "numeric_parameters_preserved": {
+    "alert_c10": 192,
+    "alert_minutes": 1,
+    "boost_c10": 190,
+    "boost_minutes": 1,
+    "press_count": 4,
+    "cooldown_minutes": 10
+  },
+  "saved_mode_after_upload": "off",
+  "runtime_mode_after_upload": "off",
+  "pwm_after_upload": "off",
+  "positions_preserved": {
+    "release_us": 1000,
+    "press_us": 1200
+  },
+  "physical_actions_sent_by_assistant": 0,
+  "field_repeat_acceptance": {
+    "status": "passed",
+    "power": "Anker long USB cable",
+    "test_rule": {
+      "below_c": 22,
+      "continuous_minutes": 1,
+      "press_count": 4,
+      "cooldown_minutes": 10
+    },
+    "user_first_batch": "第一批完成",
+    "user_second_batch": "第二批完成，已恢复19℃并保存",
+    "distinct_completed_automatic_requests": [
+      "auto-EF580E0070B9628E-1-101051",
+      "auto-EF580E0070B9628E-2-761059"
+    ],
+    "same_boot_session": "EF580E0070B9628E",
+    "request_admission_interval_ms": 660008,
+    "observed_cloud_temperature_range_c": [
+      19.0,
+      19.625
+    ],
+    "all_observed_cloud_temperature_samples_below_test_threshold": true,
+    "cloud_only_does_not_observe_every_sensor_sample": true
+  },
+  "monitors_closed": true,
+  "formal_rule_restored_by_user": {
+    "below_c": 19,
+    "continuous_minutes": 1,
+    "press_count": 4,
+    "cooldown_minutes": 10,
+    "mode": "on",
+    "saved": true
+  },
+  "formal_restore_confirmation": "第二批完成，已恢复19℃并保存",
+  "alert_settings_preserved": {
+    "below_c": 19.2,
+    "continuous_minutes": 1
+  },
+  "cloud_restore_confirmation": "saved mode on; numeric rule confirmed by user AP save, not all numeric fields exposed by cloud",
+  "remote_settings_writes_by_assistant": 0,
+  "long_term_reliability_verified": false
+}

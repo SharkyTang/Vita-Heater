@@ -2,7 +2,13 @@
 
 用 ESP32、舵机和 DS18B20 温度传感器，为现有暖气的实体按钮增加手机控制、Siri、低温提醒和自动补按。舵机模拟手指按动向上按钮，不改动暖气内部电路。
 
-当前安装版本：**v14 · `17_Interval_10Min-20261116-v14`**（2026-11-16）。单次、四次连按和 Siri 已由用户完成安装验收；设备使用 Anker 长 USB 线供电，舵机已固定使用。
+当前安装版本：**v15 · `18_Repeat_Boost-20261116-v15`**（2026-11-16）。单次、四次连按和 Siri 已由用户完成安装验收；设备使用 Anker 长 USB 线供电，舵机已固定使用。
+
+## v15 本次修复
+
+修复低温自动补按只能触发一批的问题。旧规则要求温度先回升到阈值＋1℃才能解锁；现在每次最短间隔结束后，都会重新累计完整的连续低温时间，持续偏低或再次降温均可触发下一批。
+
+Anker 现场使用临时 **22℃／1分钟／4次／间隔10分钟** 连续验收两批：用户确认两批均完整往返并松开按钮，两个独立自动请求在同一启动会话内均完成4/4，触发间隔约11分钟。验收后已恢复并保存 **19℃／1分钟／4次／间隔10分钟，实际补按开启**；提醒保持19.2℃／1分钟。[修复与验收记录](outputs/docs/低温循环补按修复与验收.md)
 
 ## 已实现的功能
 
@@ -12,11 +18,13 @@
 | 一键最暖 | 重复四次完整的“按下→退回”，轮间停 PWM 2 秒；空载 4/4 回执和用户安装带载验收通过 |
 | Siri | 查询室温、暖气按一下、暖气最暖、暖气停止本次动作；iPhone 查询和用户动作验收通过 |
 | 低温通知 | 可单独设置阈值与持续时间，通过 Blynk 推送；真实低温提醒测试已收到通知 |
-| 自动补按 | 可设置温度、持续时间、1–4 次及最短间隔；真实自动四次完整往返及 4/4 回执通过 |
+| 自动补按 | 可设置温度、持续时间、1–4 次及最短间隔；间隔后重新完整检测低温，可重复触发 |
 | 断电恢复 | 恢复最后成功保存的补按模式和参数；实际断电测试确认自动恢复开启，没有开机立即按动 |
 | 10 分钟间隔 | 正常最短间隔和未知历史的启动保护均支持 10 分钟；v14 已上传并验证旧记录按新间隔重算 |
 
-这些验收来自不同阶段：自动四次实测见 v11/v13，断电恢复实测见 v12；v14 检查了上传、参数保留和间隔变化，没有重复整套实体按压或断电测试。[安装验收](outputs/docs/安装带载验收-20261116.md) · [实际自动补按](outputs/docs/低温自动补按升级与验收.md) · [断电恢复](outputs/docs/断电自动恢复补按.md) · [v14 验证](outputs/evidence/v14-runtime-result.json)
+既有验收分别记录在各自版本：v11/v13 的自动四次、v12 的实际断电恢复、v14 的旧记录间隔重算。v15 保留这些功能及旧版源码，新增持续低温下连续多批的主程序模拟与现场验收。
+
+[安装验收](outputs/docs/安装带载验收-20261116.md) · [实际自动补按](outputs/docs/低温自动补按升级与验收.md) · [断电恢复](outputs/docs/断电自动恢复补按.md) · [v14 验证](outputs/evidence/v14-runtime-result.json)
 
 ## 当前设备设置
 
@@ -28,15 +36,15 @@
 | 补按条件 | 严格低于 **19℃**，连续 **1 分钟** |
 | 每批动作 | **4 次**完整往返 |
 | 两批补按最短间隔 | **10 分钟** |
-| 下一轮低温的恢复条件 | 有效温度达到 **20℃** |
-| 低温提醒 | 严格低于 **18.5℃**，连续 **1 分钟**；推送每小时最多一次 |
+| 重复补按 | 间隔结束后重新累计完整低温时间；无需先回升到 20℃ |
+| 低温提醒 | 严格低于 **19.2℃**，连续 **1 分钟**；推送每小时最多一次 |
 | 保存位置 | 松开 **1000 μs**／按下 **1200 μs**，仅适用于当前机构 |
 
-温度、时间和次数可在本地页面修改。新配置未保存时不会生效；模式可选关闭、试运行或实际补按。试运行只记录计划，不驱动舵机。提醒独立于补按模式，关闭补按仍可提醒。全新未配置的 v14 默认提醒为 18℃／10 分钟、补按为 18℃／5 分钟／4 次／10 分钟，模式关闭。
+温度、时间和次数可在本地页面修改。新配置未保存时不会生效；模式可选关闭、试运行或实际补按。试运行只记录计划，不驱动舵机。提醒独立于补按模式，关闭补按仍可提醒。全新未配置的 v15 默认提醒为 18℃／10 分钟、补按为 18℃／5 分钟／4 次／10 分钟，模式关闭。
 
-**10 分钟是最短间隔，不是每 10 分钟重复按四次。** 同次运行中，每轮低温最多处理一次；达到恢复温度后才观察下一轮。无效、过期或回到阈值及以上的读数会中断连续低温计时。间隔或启动保护结束后，才重新累计完整的低温持续时间。
+**低温会重复补按，每次都遵守间隔和完整持续时间。** 按当前正式参数：低于 19℃连续 1 分钟后按 4 次；随后等待 10 分钟，再重新观察低温满 1 分钟，仍低于 19℃就再按 4 次。温度不需要先回升到 20℃。无效、过期或回到阈值及以上的读数会中断连续计时；等待期间的数据不会提前计入。取消只结束本次动作，要持续停用请选择关闭并保存。
 
-重启时，有可靠记录和时间就按“当前保存间隔减去距上次补按尝试的时间”计算；历史或时间不可信则从本次启动保护 10 分钟。例如上次尝试距今 5 分钟，再等 5 分钟；已超过 10 分钟则不额外等这段间隔。间隔在动作准入前记账，之后取消也可能消耗本轮间隔。重启不续做旧批次，也不保留上次运行的低温轮次状态。[详细规则与兼容说明](outputs/docs/有效记录与重启保护均为10分钟.md)
+重启时，有可靠记录和时间就按“当前保存间隔减去距上次补按尝试的时间”计算；历史或时间不可信则从本次启动保护 10 分钟。例如上次尝试距今 5 分钟，再等 5 分钟；已超过 10 分钟则不额外等这段间隔。间隔在动作准入前记账，之后取消也可能消耗本轮间隔。重启不续做旧批次，也不借用重启前的低温计时。[重复补按规则](outputs/docs/低温循环补按修复与验收.md) · [10 分钟间隔与兼容说明](outputs/docs/有效记录与重启保护均为10分钟.md)
 
 ## 使用入口
 
@@ -91,19 +99,19 @@ cd Vita-Heater
 不需要真实凭据，不连接串口或发送云端动作：
 
 ```sh
-python3 outputs/firmware/17_Interval_10Min/tests/run_checks.py
+python3 outputs/firmware/18_Repeat_Boost/tests/run_checks.py
 ```
 
-覆盖单次与批次控制、语音请求、测温、温度规则、模式持久化、旧记录与 10 分钟间隔、主程序设置流程、云缓冲及嵌入网页。[v14 主机结果](outputs/evidence/host-tests-v14.txt) · [v14 编译结果](outputs/evidence/compile-v14.txt) · [v14 上传校验](outputs/evidence/upload-v14.txt)
+覆盖单次与批次控制、语音请求、测温、温度规则、模式持久化、旧记录与 10 分钟间隔、主程序设置流程、云缓冲及嵌入网页。[v15 主机结果](outputs/evidence/host-tests-v15.txt) · [v15 编译结果](outputs/evidence/compile-v15.txt) · [v15 上传校验](outputs/evidence/upload-v15.txt)
 
 ### 配置与编译
 
 在当前固件目录创建本机私有头文件，并分别填入自己的 AP 密码、联网 Wi-Fi 和 Blynk 设备信息：
 
 ```sh
-cp outputs/firmware/17_Interval_10Min/ap_secrets.example.h outputs/firmware/17_Interval_10Min/ap_secrets.h
-cp outputs/firmware/17_Interval_10Min/network_secrets.example.h outputs/firmware/17_Interval_10Min/network_secrets.h
-cp outputs/firmware/17_Interval_10Min/blynk_secrets.example.h outputs/firmware/17_Interval_10Min/blynk_secrets.h
+cp outputs/firmware/18_Repeat_Boost/ap_secrets.example.h outputs/firmware/18_Repeat_Boost/ap_secrets.h
+cp outputs/firmware/18_Repeat_Boost/network_secrets.example.h outputs/firmware/18_Repeat_Boost/network_secrets.h
+cp outputs/firmware/18_Repeat_Boost/blynk_secrets.example.h outputs/firmware/18_Repeat_Boost/blynk_secrets.h
 ```
 
 AP 密码须为 8–63 字节。真实配置由 `.gitignore` 排除，不要填进示例文件、README 或截图。构建产物也可能含凭据，应留在忽略的 `work/` 中。
@@ -111,20 +119,21 @@ AP 密码须为 8–63 字节。真实配置由 `.gitignore` 排除，不要填�
 ```sh
 arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
 arduino-cli core install esp32:esp32@3.3.12 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
-arduino-cli compile --fqbn esp32:esp32:esp32 --libraries outputs/firmware/.dependencies --build-path work/build-v14 outputs/firmware/17_Interval_10Min
+arduino-cli compile --fqbn esp32:esp32:esp32 --libraries outputs/firmware/.dependencies --build-path work/build-v15 outputs/firmware/18_Repeat_Boost
 ```
 
 macOS 安装 Arduino IDE 后，也可使用它内置的 Arduino CLI。上传前先保存补按关闭，等待动作结束；根据 `arduino-cli board list` 确认实际 ESP32 端口，不用其他电脑的历史端口名。当前模式会跨重启恢复，使用 Mac 调试时应保持补按关闭，恢复 Anker 供电后再按需启用。
 
 ```sh
-arduino-cli upload --fqbn esp32:esp32:esp32 --port /dev/cu.YOUR_ESP32_PORT --input-dir work/build-v14 outputs/firmware/17_Interval_10Min
+arduino-cli upload --fqbn esp32:esp32:esp32 --port /dev/cu.YOUR_ESP32_PORT --input-dir work/build-v15 outputs/firmware/18_Repeat_Boost
 ```
 
 ## 版本与文档
 
 | 目录 | 版本与用途 |
 | --- | --- |
-| `outputs/firmware/17_Interval_10Min/` | **v14 当前版**：正常及恢复间隔支持 10 分钟，旧记录按当前保存值重算 |
+| `outputs/firmware/18_Repeat_Boost/` | **v15 当前版**：冷却后完整检测低温，可反复自动补按，无需回升 1℃ |
+| `outputs/firmware/17_Interval_10Min/` | v14：正常及恢复间隔支持 10 分钟，旧记录按当前保存值重算；仍为每轮低温一次 |
 | `outputs/firmware/16_Resume_10Min/` | v13：未知历史启动保护 10 分钟，正常间隔仍至少 30 分钟 |
 | `outputs/firmware/15_Auto_Resume/` | v12：保存并恢复模式，启动保护 30 分钟 |
 | `outputs/firmware/14_Temperature_Auto/` | v11：开放实际自动补按，启动模式关闭 |
@@ -134,7 +143,7 @@ arduino-cli upload --fqbn esp32:esp32:esp32 --port /dev/cu.YOUR_ESP32_PORT --inp
 | `outputs/firmware/10_Button_Controller/` | v7：单次按压 |
 | `outputs/firmware/09_Bench_Servo/` | 早期自由定位参考 |
 
-所有旧版本保留。旧版不接受 10 分钟正常间隔，回退后须核对并保存旧版支持的参数，不能直接假设行为相同。真实私有头文件不进入 Git；历史构建清单和后续发布清单的范围见[校验清单说明](outputs/evidence/SOURCE_MANIFESTS.md)。
+所有旧版本保留。v13 及更早的温度版本不接受 10 分钟正常间隔，回退后须核对并保存对应版本支持的参数，不能直接假设行为相同。真实私有头文件不进入 Git；历史构建清单和后续发布清单的范围见[校验清单说明](outputs/evidence/SOURCE_MANIFESTS.md)。
 
 - [交付与证据索引](outputs/README.md)
 - [四次连按说明](outputs/docs/四次连按功能说明.md)

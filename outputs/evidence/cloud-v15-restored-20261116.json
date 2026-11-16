@@ -1,0 +1,19 @@
+{
+  "read_only": true,
+  "action_requests_sent": 0,
+  "settings_writes_sent": 0,
+  "numeric_parameters_confirmed_by_user_ap_save": true,
+  "records": [
+    {
+      "utc": "2026-11-16T12:37:33.292276+00:00",
+      "status": 200,
+      "values": {
+        "v2": 19.5,
+        "v3": "按压流程完成 · 四次连按已完成 4/4 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 845 秒 · 测量年龄 4 秒 · 补按间隔保护：等待结束后重新检测低温 · 保存模式 on · 恢复等待 506秒",
+        "v4": "EF580E0070B9628E-1",
+        "v6": "{\"session\":\"EF580E0070B9628E\",\"request\":\"auto-EF580E0070B9628E-2-761059\",\"result\":\"completed\",\"completed_cycles\":4,\"total_cycles\":4}",
+        "v7": "1794832622"
+      }
+    }
+  ]
+}

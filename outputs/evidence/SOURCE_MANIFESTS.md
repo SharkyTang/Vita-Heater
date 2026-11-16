@@ -21,3 +21,11 @@ v14更新：`source-sha256-v14.json`对应17目录，`delivery-sha256-v14-202611
 本次发布当前v14与v11–v13保留版本、安装/Siri/自动补按/断电恢复验收记录，并把两份README整理为当前状态。此前交付清单中的文档哈希只代表当时快照，不因本次README更新改写。
 
 `publication-source-sha256-20261116.json`记录本次Git暂存内容中的固件文件字节；`github-publication-20261116.json`记录发布审计范围。`publication-host-tests-20261116.txt`来自无私有配置的暂存内容导出，在该副本运行当前v14离线检查；不操作设备或云端。历史清单、签名快捷指令和旧版源码保留不变。
+
+## v15 重复低温补按
+
+`source-sha256-v15.json`对应独立18_Repeat_Boost的30份公开源码与测试文件，私有配置不在清单中。17/v14按原源清单保持一致；旧版与历史交付快照不改写。本次更新README和当前规则说明，交付快照另记为`delivery-sha256-v15-20261116.json`。此前publication源清单记录Git字节；两份依赖示例在工作副本使用CRLF，经Git文本标准化后才与该清单一致，未修改依赖。
+
+## v15 GitHub 发布
+
+本次提交保留此前版本与历史快照，发布18_Repeat_Boost及连续两批现场验收，并更新两份README。`publication-source-sha256-v15-20261116.json`记录本次暂存固件文件的Git字节；`github-publication-v15-20261116.json`记录发布审计。`publication-host-tests-v15-20261116.txt`来自不含私有配置的暂存内容导出，在导出副本运行v15离线检查。本次README更新不改写此前交付快照；Git发布不重刷设备或触发动作。
