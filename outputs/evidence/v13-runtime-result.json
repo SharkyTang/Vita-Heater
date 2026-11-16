@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-16",
+  "version": "16_Resume_10Min-20261116-v13",
+  "uploaded": true,
+  "flash_hash_verified": true,
+  "host_tests_passed": true,
+  "compile_passed": true,
+  "fallback_protection_seconds": 600,
+  "normal_cooldown_minimum_seconds": 1800,
+  "preserved_device_settings": {
+    "alert_c10": 185,
+    "alert_minutes": 10,
+    "boost_c10": 190,
+    "boost_minutes": 1,
+    "press_count": 4,
+    "cooldown_minutes": 30
+  },
+  "pre_upload_discovery": "Device had user-adjusted boost duration 1 minute and alert 18.5C; preserved actual stored values instead of overwriting with prior 5-minute profile.",
+  "post_upload_observed_wait_seconds": [
+    597,
+    592,
+    0,
+    0
+  ],
+  "post_upload_mode": "off",
+  "post_upload_pwm": "OFF",
+  "calibration": {
+    "release_us": 1000,
+    "press_us": 1200
+  },
+  "root_actuation_requests_sent": 0,
+  "root_remote_settings_writes": 0,
+  "reenabled_after_anker": true,
+  "updated_utc": "2026-11-16T11:06:38.139159+00:00",
+  "reenable_user_confirmation": "已保存，实际补按已开启",
+  "current_power": "Anker long USB cable",
+  "last_saved_mode": "on",
+  "cloud_observation": {
+    "utc": "2026-11-16T11:05:02.799323+00:00",
+    "status": 200,
+    "values": {
+      "v2": 18.75,
+      "v3": "按压流程完成 · 四次连按已完成 4/4 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 138 秒 · 测量年龄 1 秒 · 重启恢复保护：正在确认时间与补按间隔 · 保存模式 on · 恢复等待 1779秒",
+      "v4": "215F8DD3E2DE915B-1",
+      "v6": "{\"session\":\"215F8DD3E2DE915B\",\"request\":\"auto-215F8DD3E2DE915B-1-126570\",\"result\":\"completed\",\"completed_cycles\":4,\"total_cycles\":4}",
+      "v7": "1794827060"
+    }
+  },
+  "naturally_triggered_automatic_flow": {
+    "request": "auto-215F8DD3E2DE915B-1-126570",
+    "counts_seen": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "completed_receipt": {
+      "session": "215F8DD3E2DE915B",
+      "request": "auto-215F8DD3E2DE915B-1-126570",
+      "result": "completed",
+      "completed_cycles": 4,
+      "total_cycles": 4
+    },
+    "boot_session_unchanged": true,
+    "physical_release_independently_confirmed_this_update": false
+  },
+  "normal_interval_observed_after_auto_admission_seconds": 1800,
+  "monitors_closed": true,
+  "long_term_reliability_verified": false
+}

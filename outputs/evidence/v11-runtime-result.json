@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-16",
+  "version": "14_Temperature_Auto-20261116-v11",
+  "uploaded": true,
+  "flash_hash_verified": true,
+  "post_upload_mac_baseline": {
+    "mode": "off",
+    "automatic_capability": true,
+    "pwm": "OFF",
+    "calibrated": true,
+    "release_us": 1000,
+    "press_us": 1200,
+    "temperature_valid": true,
+    "last_temperature_c": 19.9375,
+    "no_motion_observed": true
+  },
+  "root_actuation_requests_sent": 0,
+  "automatic_test": {
+    "temporary_settings": {
+      "boost_c10": 220,
+      "boost_minutes": 1,
+      "press_count": 4,
+      "cooldown_minutes": 30,
+      "mode": "on"
+    },
+    "user_observation": "自动完整往返4次，无重启且已松开按钮",
+    "request": "auto-66C29232CCCAC1E7-1-143855",
+    "session": "66C29232CCCAC1E7",
+    "observed_counts": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "completed_receipt": {
+      "utc": "2026-11-16T08:34:39.945465+00:00",
+      "v4": "66C29232CCCAC1E7-1",
+      "v3": "按压流程完成 · 四次连按已完成 4/4 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 155 秒 · 测量年龄 5 秒 · 本轮低温已处理；等待回升1℃",
+      "ack": {
+        "session": "66C29232CCCAC1E7",
+        "request": "auto-66C29232CCCAC1E7-1-143855",
+        "result": "completed",
+        "completed_cycles": 4,
+        "total_cycles": 4
+      }
+    },
+    "cloud_boot_session_unchanged": true,
+    "reported_uptime_seconds_first": 134,
+    "reported_uptime_seconds_last": 231,
+    "no_reboot_observed_during_cycle": true,
+    "user_confirmed_mechanical_release": true
+  },
+  "formal_rule": {
+    "boost_c10": 190,
+    "boost_minutes": 5,
+    "press_count": 4,
+    "cooldown_minutes": 30,
+    "applied": true,
+    "mode": "on",
+    "recovery_c10": 200,
+    "user_confirmation": "已保存19℃／5分钟／4次／30分钟，实际补按已启用",
+    "numeric_readback_source": "User confirmation from device AP page; cloud V3 does not expose individual settings fields",
+    "root_direct_numeric_readback": false,
+    "natural_19c_5minute_trigger_observed": false
+  },
+  "updated_utc": "2026-11-16T08:38:53.097246+00:00",
+  "temporary_rule_removed_user_confirmed": true,
+  "last_cloud_observation": {
+    "utc": "2026-11-16T08:36:40.665468+00:00",
+    "status": 200,
+    "values": {
+      "v2": 20.25,
+      "v3": "按压流程完成 · 四次连按已完成 4/4 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 231 秒 · 测量年龄 1 秒 · 等待低于补按阈值",
+      "v4": "66C29232CCCAC1E7-1",
+      "v6": "{\"session\":\"66C29232CCCAC1E7\",\"request\":\"auto-66C29232CCCAC1E7-1-143855\",\"result\":\"completed\",\"completed_cycles\":4,\"total_cycles\":4}",
+      "v7": "1794818152"
+    }
+  },
+  "reminder_rule": {
+    "alert_c10": 180,
+    "alert_minutes": 10,
+    "unchanged_per_test_instructions_and_user_confirmation": true
+  },
+  "power": "Anker USB with long cable, user installed mounting",
+  "monitors_closed": true,
+  "long_term_reliability_verified": false
+}

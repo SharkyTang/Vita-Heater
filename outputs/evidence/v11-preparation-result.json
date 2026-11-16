@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-16",
+  "version": "14_Temperature_Auto-20261116-v11",
+  "status": "prepared; pending confirmed ESP32 USB data connection",
+  "source_preserved_v10_verified": true,
+  "host_checks_passed": true,
+  "esp32_compile_passed": true,
+  "program_bytes": 1108101,
+  "global_variable_bytes": 51636,
+  "compiled_inputs_matched_source": true,
+  "automatic_capability": true,
+  "boot_mode": "off",
+  "requested_formal_rule": {
+    "boost_c10": 190,
+    "boost_minutes": 5,
+    "press_count": 4,
+    "cooldown_minutes": 30
+  },
+  "device_uploaded": false,
+  "root_real_actuation_requests_sent": 0,
+  "actual_automatic_cycle_verified": false,
+  "current_device_expected_version": "v10; no new upload this update",
+  "connection_observation": "Arduino CLI board list after user reported Mac connection did not enumerate ESP32 CP2102. No attempt was made to flash the Anker hub port. User was asked to reconnect using the previously working USB data cable."
+}

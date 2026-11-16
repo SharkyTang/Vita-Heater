@@ -1,59 +1,81 @@
 # Vita Heater
 
-用 ESP32、舵机和温度传感器，为现有暖气的实体按钮增加手机控制、Siri 入口和低温提醒。
+用 ESP32、舵机和 DS18B20 温度传感器，为现有暖气的实体按钮增加手机控制、Siri、低温提醒和自动补按。舵机模拟手指按动向上按钮，不改动暖气内部电路。
 
-舵机模拟手指按动暖气的向上按钮，不改动暖气内部电路。当前执行器只能请求升档，没有降档执行器或暖气档位反馈，因此温度功能属于低温补按规则，不能承诺精确双向恒温。
+当前安装版本：**v14 · `17_Interval_10Min-20261116-v14`**（2026-11-16）。单次、四次连按和 Siri 已由用户完成安装验收；设备使用 Anker 长 USB 线供电，舵机已固定使用。
 
-## 当前进度
+## 已实现的功能
 
-截至 2026-11-14，最近确认的设备版本为 11月13日安装的 **v10**。已验收的具体功能见下表；当前阶段使用 Mac 做软件调试，实际自动补按在固件中锁定，页面只开放“关闭”和“试运行”。
-
-本次仓库整理将原有AP口令拆分到本机私有配置，控制逻辑保持不变。仓库源码与旧闪存构建输入不再逐字相同；本次发布不重新上传设备。历史SHA256清单对应11月13日原始构建，新发布清单另行记录，见[校验清单说明](outputs/evidence/SOURCE_MANIFESTS.md)。
-
-| 功能 | 实现与验收状态 |
+| 功能 | 当前行为与验证 |
 | --- | --- |
-| 本地“按一下” | 已实现；此前 Anker 供电、舵机离开按钮时，本地页面和手机移动数据各完成一次往返 |
-| 一键最暖 · 按4次 | 本地页面、Blynk 网页按钮和 Siri 入口已实现；实体四次往返及暖气档位待验收 |
-| Siri 查询室温 | iPhone 点击快捷指令和 Siri 语音调用均已确认正常 |
-| Siri 单次／四次／取消 | 已安装，Apple 原生离线场景通过；真实语音动作待验收 |
-| 低温手机提醒 | 临时22℃／持续1分钟条件下，已确认收到 Blynk 推送；之后恢复默认设置 |
-| 温度补按试运行 | 实际测温满足条件后记录了一次计划，触发样本中 PWM 关闭 |
-| 实际自动补按 | 当前不可用，等待供电与暖气带载验收后再开放 |
+| 按一下 | 按下、退回并停止 PWM；本地页面和 Blynk 均可操作，安装带载验收通过 |
+| 一键最暖 | 重复四次完整的“按下→退回”，轮间停 PWM 2 秒；空载 4/4 回执和用户安装带载验收通过 |
+| Siri | 查询室温、暖气按一下、暖气最暖、暖气停止本次动作；iPhone 查询和用户动作验收通过 |
+| 低温通知 | 可单独设置阈值与持续时间，通过 Blynk 推送；真实低温提醒测试已收到通知 |
+| 自动补按 | 可设置温度、持续时间、1–4 次及最短间隔；真实自动四次完整往返及 4/4 回执通过 |
+| 断电恢复 | 恢复最后成功保存的补按模式和参数；实际断电测试确认自动恢复开启，没有开机立即按动 |
+| 10 分钟间隔 | 正常最短间隔和未知历史的启动保护均支持 10 分钟；v14 已上传并验证旧记录按新间隔重算 |
 
-“流程完成”表示软件完成了按压、返回与停止 PWM 的步骤，不证明暖气识别了按键或已达到最高档。重启不会续做旧请求或自动回位，掉电也无法保证机械返回。
+这些验收来自不同阶段：自动四次实测见 v11/v13，断电恢复实测见 v12；v14 检查了上传、参数保留和间隔变化，没有重复整套实体按压或断电测试。[安装验收](outputs/docs/安装带载验收-20261116.md) · [实际自动补按](outputs/docs/低温自动补按升级与验收.md) · [断电恢复](outputs/docs/断电自动恢复补按.md) · [v14 验证](outputs/evidence/v14-runtime-result.json)
 
-## 组成与接线
+## 当前设备设置
+
+以下为 2026-11-16 最后一次保存并确认的个人设备设置，不是新设备的出厂默认值。
+
+| 参数 | 当前值 |
+| --- | --- |
+| 补按模式 | 实际补按，已保存，重启自动恢复 |
+| 补按条件 | 严格低于 **19℃**，连续 **1 分钟** |
+| 每批动作 | **4 次**完整往返 |
+| 两批补按最短间隔 | **10 分钟** |
+| 下一轮低温的恢复条件 | 有效温度达到 **20℃** |
+| 低温提醒 | 严格低于 **18.5℃**，连续 **1 分钟**；推送每小时最多一次 |
+| 保存位置 | 松开 **1000 μs**／按下 **1200 μs**，仅适用于当前机构 |
+
+温度、时间和次数可在本地页面修改。新配置未保存时不会生效；模式可选关闭、试运行或实际补按。试运行只记录计划，不驱动舵机。提醒独立于补按模式，关闭补按仍可提醒。全新未配置的 v14 默认提醒为 18℃／10 分钟、补按为 18℃／5 分钟／4 次／10 分钟，模式关闭。
+
+**10 分钟是最短间隔，不是每 10 分钟重复按四次。** 同次运行中，每轮低温最多处理一次；达到恢复温度后才观察下一轮。无效、过期或回到阈值及以上的读数会中断连续低温计时。间隔或启动保护结束后，才重新累计完整的低温持续时间。
+
+重启时，有可靠记录和时间就按“当前保存间隔减去距上次补按尝试的时间”计算；历史或时间不可信则从本次启动保护 10 分钟。例如上次尝试距今 5 分钟，再等 5 分钟；已超过 10 分钟则不额外等这段间隔。间隔在动作准入前记账，之后取消也可能消耗本轮间隔。重启不续做旧批次，也不保留上次运行的低温轮次状态。[详细规则与兼容说明](outputs/docs/有效记录与重启保护均为10分钟.md)
+
+## 使用入口
+
+手机连接设备的 `ESP32-Servo` Wi-Fi，访问 `http://192.168.4.1/`。页面提供按一下、四次连按、取消退回、位置校准及温度设置。动作接口只接受设备自身 AP 上的请求；远程控制使用 Blynk。
+
+Blynk 主要通道如下，网页和手机 App 的控件布局分别配置：
+
+| 通道 | 用途 |
+| --- | --- |
+| V1 | 单次按压，Integer 0–1，瞬时按钮，默认 0 |
+| V2 | 最近有效温度，Double |
+| V3 | 动作、测温和补按状态，String |
+| V4 | 语音控制会话 |
+| V5 | 带请求身份与有效期的语音命令 |
+| V6 | 动作回执 |
+| V7 | 测量 UTC 时间 |
+| V8 | 四次连按，Integer 0–1，瞬时 Push 按钮，默认 0 |
+
+V1、V5、V8 不恢复重连前的历史控制值。低温事件代码为 `low_temperature`，配置 Device Owner 推送及 1 小时限频。[Blynk 与 Siri 配置](outputs/docs/Blynk与Siri操作.md)
+
+`outputs/shortcuts/` 保存五份无真实令牌的 Apple 签名模板：共用“暖气语音入口”，以及“查询室温”“暖气按一下”“暖气最暖”“暖气停止本次动作”。先导入共用入口，在自己的私有副本填入设备令牌，再导入四个口令。已配置的本人设备无需重复导入，含令牌的个人副本不要导出分享。
+
+可说“运行快捷指令查询室温”。查询返回最近上报温度和测量年龄，超过 3 分钟不作为有效室温；正常云端约 2 分钟更新。动作发送一次后查询匹配回执，不自动重发。[Siri 使用与验收](outputs/docs/Siri使用与验收.md)
+
+## 硬件与接线
 
 当前原型使用 ESP32 开发板、PM20S 20kg 舵机和三线 DS18B20 温度模块。
 
 | 模块 | 接口 |
 | --- | --- |
 | 舵机信号 | GPIO25 |
-| 舵机供电 | 板端独立5V与GND，信号地共地 |
+| 舵机供电 | 板端独立 5V 电源针与 GND，信号地共地 |
 | 温度模块数据 | GPIO26 |
-| 温度模块供电 | 3.3V与GND |
+| 温度模块供电 | 3.3V 与 GND |
+| 整板供电 | Anker 单根 USB 长线 |
 
-以模块端子标识为准，不能单凭线色确定功能。当前实际接线与机械说明见[本地校准与验收](outputs/docs/本地校准与验收.md)。
+以模块端子的标识为准，不能单凭线色接线。1000／1200 μs 是当前安装位置，固件含此项目的一次性位置导入，其他机构须自行校准；改变摆臂或安装几何后也需重新检查。[本地校准](outputs/docs/本地校准与验收.md)
 
-本人的既有机构确认了 **1000 μs松开／1200 μs按下**，固件含该项目的一次性位置导入。它们不是其他舵机或支架的通用校准值。当前只是把整只舵机移离暖气，未改变摆臂与轴的关系；若改变安装几何，应重新做两点校准。
-
-Mac 带载试验曾记录到欠压复位。更长供电线到位后，下一步是 Anker 整板单USB供电的四次空载测试，再做暖气带载测试；目前不重复诱发该故障。[历史供电记录](outputs/docs/Mac供电欠压实测.md)
-
-## 本地页面与默认规则
-
-手机连接设备的 `ESP32-Servo` Wi-Fi 后，打开 `http://192.168.4.1/`。页面提供单次、四次、取消退回、安装位置校准及“温度提醒与补按试运行”。动作接口只接受设备自身AP上的请求，远程控制通过 Blynk。
-
-当前已恢复并经设备确认的默认值：
-
-| 参数 | 默认值 |
-| --- | --- |
-| 低温提醒 | 严格低于18℃，连续10分钟 |
-| 补按条件 | 严格低于18℃，连续5分钟 |
-| 每次计划 | 4次 |
-| 补按最短间隔 | 30分钟 |
-| 补按模式 | 关闭 |
-
-提醒独立于补按模式，关闭补按仍可提醒；手机推送每小时最多一次。试运行只记录计划、不驱动舵机。每轮低温最多提出一次补按计划，升至补按阈值＋1℃后才重新观察，并继续遵守间隔。无效或过期测温打断连续计时。重启保留数字参数，但补按模式恢复关闭。
+Mac 带载测试曾记录到欠压复位，未测得电压，也未确定全部历史故障的单一根因；Anker 下已完成用户安装验收。[历史供电记录](outputs/docs/Mac供电欠压实测.md) · [四次空载排查](outputs/docs/四次连按排查与空载验收-20261114.md)
 
 ## 从仓库开始
 
@@ -62,109 +84,65 @@ git clone https://github.com/SharkyTang/Vita-Heater.git
 cd Vita-Heater
 ```
 
-离线测试需要 Python 3、Node.js 和支持 C++17 的 `c++` 编译器。ESP32 编译需要 Arduino CLI；当前通过验证的板型为 `esp32:esp32:esp32`，Espressif core **3.3.12**。
+离线检查需要 Python 3、Node.js 和支持 C++17 的 `c++` 编译器。ESP32 编译使用 Arduino CLI，已验证板型为 `esp32:esp32:esp32`，Espressif core **3.3.12**。固定依赖保存在 `outputs/firmware/.dependencies/`：Blynk **1.4.0**、OneWire **2.3.8**、DallasTemperature **4.0.5**，各库保留原许可证。
 
-仓库在 `outputs/firmware/.dependencies/` 保存了使用中的 Blynk1.4.0、OneWire2.3.8、DallasTemperature4.0.5，保留各库原有许可证。无需使用 `work/` 中的本机临时构建产物。
+### 离线检查
 
-### 配置个人设备
-
-在当前固件目录创建本机私有配置：
+不需要真实凭据，不连接串口或发送云端动作：
 
 ```sh
-cp outputs/firmware/13_Temperature_Controller/ap_secrets.example.h outputs/firmware/13_Temperature_Controller/ap_secrets.h
-cp outputs/firmware/13_Temperature_Controller/network_secrets.example.h outputs/firmware/13_Temperature_Controller/network_secrets.h
-cp outputs/firmware/13_Temperature_Controller/blynk_secrets.example.h outputs/firmware/13_Temperature_Controller/blynk_secrets.h
+python3 outputs/firmware/17_Interval_10Min/tests/run_checks.py
 ```
 
-在 `ap_secrets.h` 为设备热点设置自己的8–63字节密码；在 `network_secrets.h` 填自己的 Wi-Fi 名称与密码；在 `blynk_secrets.h` 填自己的 Blynk Template ID、名称和设备令牌。真实配置已被 `.gitignore` 排除，不要把凭据填进示例文件、README 或截图。
+覆盖单次与批次控制、语音请求、测温、温度规则、模式持久化、旧记录与 10 分钟间隔、主程序设置流程、云缓冲及嵌入网页。[v14 主机结果](outputs/evidence/host-tests-v14.txt) · [v14 编译结果](outputs/evidence/compile-v14.txt) · [v14 上传校验](outputs/evidence/upload-v14.txt)
 
-Blynk 的主要通道：
+### 配置与编译
 
-| 通道 | 用途 |
-| --- | --- |
-| V1 | 人工单次按压，Integer0–1，默认0 |
-| V2 | 最近有效温度，Double |
-| V3 | 动作、温度有效性与补按状态，String |
-| V4–V7 | 语音会话、请求、回执和测量时间，内部用途 |
-| V8 | 人工四次按压，Integer0–1，默认0，瞬时Push按钮 |
-
-V1、V5、V8关闭重连恢复历史值。低温事件代码为 `low_temperature`，启用 Device Owner 推送，平台限频1小时。手机 App 和网页的控件布局分别配置。[完整通道说明](outputs/docs/Blynk与Siri操作.md)
-
-### 离线测试
-
-在仓库根目录运行，不连接串口、不发送设备动作或云请求，也不需要真实凭据：
+在当前固件目录创建本机私有头文件，并分别填入自己的 AP 密码、联网 Wi-Fi 和 Blynk 设备信息：
 
 ```sh
-python3 outputs/firmware/13_Temperature_Controller/tests/run_checks.py
+cp outputs/firmware/17_Interval_10Min/ap_secrets.example.h outputs/firmware/17_Interval_10Min/ap_secrets.h
+cp outputs/firmware/17_Interval_10Min/network_secrets.example.h outputs/firmware/17_Interval_10Min/network_secrets.h
+cp outputs/firmware/17_Interval_10Min/blynk_secrets.example.h outputs/firmware/17_Interval_10Min/blynk_secrets.h
 ```
 
-测试覆盖控制状态机、1–4次批次、请求身份与有效期、温度规则、持久化读写、实际固件函数模拟、云缓冲和嵌入网页行为。见[仓库源码复查](outputs/evidence/publication-host-tests-20261114.txt)及[历史v10主机结果](outputs/evidence/host-tests-v10.txt)。主机测试不能替代电源、实体机械或暖气验收。
-
-### 编译
-
-先安装已验证版本的ESP32 core，然后只编译当前固件：
+AP 密码须为 8–63 字节。真实配置由 `.gitignore` 排除，不要填进示例文件、README 或截图。构建产物也可能含凭据，应留在忽略的 `work/` 中。
 
 ```sh
 arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
 arduino-cli core install esp32:esp32@3.3.12 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
-arduino-cli compile --fqbn esp32:esp32:esp32 --libraries outputs/firmware/.dependencies --build-path work/build-v10 outputs/firmware/13_Temperature_Controller
+arduino-cli compile --fqbn esp32:esp32:esp32 --libraries outputs/firmware/.dependencies --build-path work/build-v14 outputs/firmware/17_Interval_10Min
 ```
 
-macOS 如安装的是 Arduino IDE，可以使用其内置 CLI 路径替代 `arduino-cli`。上传前先让舵机离开按钮，再根据 `arduino-cli board list` 选择实际 ESP32 端口；本机曾使用的端口名不能直接当作其他电脑的端口。
+macOS 安装 Arduino IDE 后，也可使用它内置的 Arduino CLI。上传前先保存补按关闭，等待动作结束；根据 `arduino-cli board list` 确认实际 ESP32 端口，不用其他电脑的历史端口名。当前模式会跨重启恢复，使用 Mac 调试时应保持补按关闭，恢复 Anker 供电后再按需启用。
 
 ```sh
-arduino-cli upload --fqbn esp32:esp32:esp32 --port /dev/cu.YOUR_ESP32_PORT --input-dir work/build-v10 outputs/firmware/13_Temperature_Controller
+arduino-cli upload --fqbn esp32:esp32:esp32 --port /dev/cu.YOUR_ESP32_PORT --input-dir work/build-v14 outputs/firmware/17_Interval_10Min
 ```
 
-当前自动补按锁定是开发阶段的有意边界，不应通过改页面或直接切换编译标志来代替供电、四次空载和暖气带载验收。
+## 版本与文档
 
-## Siri 快捷指令
+| 目录 | 版本与用途 |
+| --- | --- |
+| `outputs/firmware/17_Interval_10Min/` | **v14 当前版**：正常及恢复间隔支持 10 分钟，旧记录按当前保存值重算 |
+| `outputs/firmware/16_Resume_10Min/` | v13：未知历史启动保护 10 分钟，正常间隔仍至少 30 分钟 |
+| `outputs/firmware/15_Auto_Resume/` | v12：保存并恢复模式，启动保护 30 分钟 |
+| `outputs/firmware/14_Temperature_Auto/` | v11：开放实际自动补按，启动模式关闭 |
+| `outputs/firmware/13_Temperature_Controller/` | v10：温度提醒与试运行，实际补按锁定 |
+| `outputs/firmware/12_Voice_Controller/` | v9：Siri 入口 |
+| `outputs/firmware/11_Batch_Controller/` | v8：四次连按 |
+| `outputs/firmware/10_Button_Controller/` | v7：单次按压 |
+| `outputs/firmware/09_Bench_Servo/` | 早期自由定位参考 |
 
-`outputs/shortcuts/` 保存5份无真实令牌的 Apple 签名模板：一个共用“暖气语音入口”加四个正式口令：
+所有旧版本保留。旧版不接受 10 分钟正常间隔，回退后须核对并保存旧版支持的参数，不能直接假设行为相同。真实私有头文件不进入 Git；历史构建清单和后续发布清单的范围见[校验清单说明](outputs/evidence/SOURCE_MANIFESTS.md)。
 
-- 查询室温
-- 暖气按一下
-- 暖气最暖
-- 暖气停止本次动作
+- [交付与证据索引](outputs/README.md)
+- [四次连按说明](outputs/docs/四次连按功能说明.md)
+- [温度规则与验收](outputs/docs/温度规则与验收.md)
+- [10 分钟规则](outputs/docs/有效记录与重启保护均为10分钟.md)
+- [实现与测试边界](outputs/docs/实现与测试边界.md)
+- [快捷指令生成源和离线工具](tools/shortcuts/README.md)
 
-先导入共用入口，在自己的私有副本填入设备令牌，再导入四个口令。已经正常配置的本人设备无需重复导入。填入令牌后的副本不要导出、公开分享或重新交给签名服务。
+## 使用边界
 
-可以说“运行快捷指令查询室温”。返回值明确表示最近上报温度和测量年龄，超过3分钟不当作有效室温；云端正常约2分钟更新。动作请求只发送一次，随后查询与本次身份匹配的回执，不自动重发。[Siri使用与验收](outputs/docs/Siri使用与验收.md)
-
-## 目录与保留版本
-
-```text
-outputs/
-  firmware/
-    09_Bench_Servo/             早期自由定位参考
-    10_Button_Controller/       v7：单次版本，保留回退
-    11_Batch_Controller/        v8：四次连按开发版本
-    12_Voice_Controller/        v9：语音版本
-    13_Temperature_Controller/  v10：当前版本
-    .dependencies/             固定版本依赖
-  shortcuts/                   无令牌签名模板
-  docs/                        操作、校准与证据边界
-  evidence/                    历史构建、测试和现场观察
-work/                          本机临时文件，不提交
-```
-
-快捷指令生成源和离线测试工具另保存在[tools/shortcuts](tools/shortcuts/README.md)，生成产物写入忽略的`work/shortcuts/`，不会覆盖本人已配置入口。
-
-源码、测试、版本与验收记录一同保留；历史阶段文档仅对应当时条件。[完整交付说明](outputs/README.md) · [四次连按](outputs/docs/四次连按功能说明.md) · [温度规则与验收](outputs/docs/温度规则与验收.md) · [实现与测试边界](outputs/docs/实现与测试边界.md)
-
-## 后续同步
-
-本地项目的`origin`固定指向本仓库，`main`跟踪`origin/main`。以后在这个项目目录提交新进度后，用`git push`同步；连接会保留，修改文件本身不会自动上传。
-
-```sh
-git status
-git add README.md outputs tools .gitignore .gitattributes
-git commit -m "Describe the progress in this update"
-git push
-```
-
-私有配置、构建产物和本机诊断由忽略规则保护，提交前仍应查看`git status`确认范围。
-
-## 下一步
-
-供电线到位后，依次验收四次空载、暖气带载、Siri真实单次／四次／取消，再决定开放实际自动补按。长期供电、动作中断网返回和断电机械状态仍需独立检查。
+单个向上按钮没有自动降档、开关状态或暖气档位反馈，自动补按不能承诺精确双向恒温。“最暖”是四次按压口令；“流程完成”表示软件完成了动作步骤，不证明暖气达到最高档。断电无法保证机械退回，重启也不会续做旧动作或自动回位。长期供电、传感器放置与测温精度、动作中断网及意外掉电仍需独立观察，保留暖气本身的保护功能。

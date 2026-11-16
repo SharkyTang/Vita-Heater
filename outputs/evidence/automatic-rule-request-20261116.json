@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-16",
+  "source": "User response in this chat",
+  "user_statement": "低于19℃，持续5分钟，按4次",
+  "requested_rule": {
+    "boost_c10": 190,
+    "boost_minutes": 5,
+    "press_count": 4,
+    "cooldown_minutes": 30,
+    "recovery_c10": 200,
+    "max_triggers_per_low_episode": 1
+  },
+  "requested_rule_applied_to_device": true,
+  "reminder_rule": "independent; last confirmed 18C for 10 minutes",
+  "boot_mode_requirement": "off; explicit user save required for on",
+  "status": "v11 uploaded; actual automatic four-cycle test passed; user confirmed formal 19C/5min/4/30 on saved",
+  "application_evidence": "v11-runtime-result.json"
+}

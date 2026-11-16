@@ -1,0 +1,82 @@
+{
+  "utc_recorded": "2026-11-14T08:56:34.155212+00:00",
+  "device_version": "13_Temperature_Controller-20261113-v10",
+  "root_real_action_requests_sent": 0,
+  "firmware_uploaded_this_turn": false,
+  "production_control_logic_changed": false,
+  "calibration_changed": false,
+  "cooldown_changed": false,
+  "calibration_us": {
+    "release": 1000,
+    "press": 1200
+  },
+  "single_and_inter_cycle_cooldown_ms": 2000,
+  "cooldown_blocks_remaining_batch_cycles": false,
+  "offline_actual_handlers_pwm_comparison": {
+    "matched": true,
+    "writes": 328,
+    "cycles": 4,
+    "pwm_off_intervals_ms": [
+      2000,
+      2000,
+      2000
+    ],
+    "ideal_total_ms": 15800
+  },
+  "user_mac_observation": "有移动有退回 是一次移动四次的距离并退回 现在有mac供电 没有靠着暖气按钮",
+  "mac_read_only_baseline": {
+    "reset_reason": 9,
+    "calibrated": true,
+    "pwm": "OFF",
+    "causal_link_to_reported_movement_not_proven": true,
+    "previous_action_receipt_was_cleared": true
+  },
+  "anker_unloaded_test": {
+    "user_power_confirmed": "已换成Anker，暂未点动作",
+    "one_user_initiated_v8_request": true,
+    "user_mechanical_observation": "四次独立往返，每次回到同一位置",
+    "session": "FFB50741BD53F016-1",
+    "request": "v8-0001c211-258880b6",
+    "observed_completed_cycles": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "first_completed_sample": {
+      "utc": "2026-11-14T08:53:10.696488+00:00",
+      "status": 200,
+      "values": {
+        "v3": "按压流程完成 · 四次连按已完成 4/4 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 136 秒 · 测量年龄 1 秒 · 低温补按已关闭",
+        "v6": "{\"session\":\"FFB50741BD53F016-1\",\"request\":\"v8-0001c211-258880b6\",\"result\":\"completed\",\"completed_cycles\":4,\"total_cycles\":4}",
+        "v4": "FFB50741BD53F016-1"
+      }
+    },
+    "last_observed_sample": {
+      "utc": "2026-11-14T08:55:14.226610+00:00",
+      "status": 200,
+      "values": {
+        "v3": "按压流程完成 · 四次连按已完成 4/4 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 256 秒 · 测量年龄 1 秒 · 低温补按已关闭",
+        "v6": "{\"session\":\"FFB50741BD53F016-1\",\"request\":\"v8-0001c211-258880b6\",\"result\":\"completed\",\"completed_cycles\":4,\"total_cycles\":4}",
+        "v4": "FFB50741BD53F016-1"
+      }
+    },
+    "same_cloud_session_throughout": true,
+    "restart_observed_in_window": false
+  },
+  "current_power": "Anker, whole-board single USB; user-confirmed",
+  "servo_away_from_heater": true,
+  "temperature_automatic_actuation_locked": true,
+  "cloud_watch_closed": true,
+  "pending": [
+    "heater-loaded response",
+    "Siri real actuation/cancel",
+    "long-term power"
+  ],
+  "limitations": [
+    "Cloud status is sampled, not a measured PWM waveform",
+    "Physical return confirmed by user, no shaft position sensor",
+    "Mac brownout cause record does not reconstruct prior movement or prove a single failing power component"
+  ]
+}

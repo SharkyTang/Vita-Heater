@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-16",
+  "version": "17_Interval_10Min-20261116-v14",
+  "uploaded": true,
+  "flash_hash_verified": true,
+  "host_tests_passed": true,
+  "esp32_compile_passed": true,
+  "requested_normal_interval_minutes": 10,
+  "fallback_protection_seconds": 600,
+  "other_parameters_preserved_during_flash": true,
+  "post_save_settings": {
+    "alert_c10": 185,
+    "alert_minutes": 1,
+    "boost_c10": 190,
+    "boost_minutes": 1,
+    "press_count": 4,
+    "cooldown_minutes": 10
+  },
+  "numeric_save_confirmation_source": "User AP page confirmation; cloud V3 proves remaining interval changed but does not expose every numeric field",
+  "user_confirmation": "已保存10分钟，实际补按已开启",
+  "runtime_mode": "on",
+  "saved_mode": "on",
+  "power": "Anker long USB cable",
+  "old_record_override_field_evidence": {
+    "before_save": {
+      "utc": "2026-11-16T11:16:56.111323+00:00",
+      "status": 200,
+      "values": {
+        "v2": 19.75,
+        "v3": "待命 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 8 秒 · 测量年龄 3 秒 · 低温补按已关闭 · 保存模式 off · 恢复等待 1064秒",
+        "v4": "23EFF377A8792E90-1",
+        "v6": "{\"session\":\"\",\"request\":\"\",\"result\":\"idle\",\"completed_cycles\":0,\"total_cycles\":0}",
+        "v7": "1794827774"
+      }
+    },
+    "first_on_after_save": {
+      "utc": "2026-11-16T11:16:59.271864+00:00",
+      "status": 200,
+      "values": {
+        "v2": 19.688,
+        "v3": "待命 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 49 秒 · 测量年龄 4 秒 · 等待低于补按阈值 · 保存模式 on · 恢复等待 0秒",
+        "v4": "23EFF377A8792E90-1",
+        "v6": "{\"session\":\"\",\"request\":\"\",\"result\":\"idle\",\"completed_cycles\":0,\"total_cycles\":0}",
+        "v7": "1794827813"
+      }
+    },
+    "old_wait_seconds": 1064,
+    "observed_transition_elapsed_seconds": 3.160541,
+    "same_boot": true,
+    "old_interval_could_not_expire_naturally_in_this_time": true
+  },
+  "last_cloud_observation": {
+    "utc": "2026-11-16T11:17:34.212557+00:00",
+    "status": 200,
+    "values": {
+      "v2": 19.688,
+      "v3": "待命 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 49 秒 · 测量年龄 4 秒 · 等待低于补按阈值 · 保存模式 on · 恢复等待 0秒",
+      "v4": "23EFF377A8792E90-1",
+      "v6": "{\"session\":\"\",\"request\":\"\",\"result\":\"idle\",\"completed_cycles\":0,\"total_cycles\":0}",
+      "v7": "1794827813"
+    }
+  },
+  "root_actuation_requests_sent": 0,
+  "root_remote_settings_writes": 0,
+  "monitors_closed": true,
+  "physical_automatic_batch_repeated_for_this_version": false,
+  "long_term_reliability_verified": false
+}

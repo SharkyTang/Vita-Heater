@@ -1,0 +1,24 @@
+STATUS version=15_Auto_Resume-20261116-v12 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=19.3125 age_ms=4302
+HEALTH uptime_ms=19322 free_heap=144268 min_heap=127680 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=190 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=available
+AUTO_RESUME saved_mode=off runtime_mode=off state=legacy_off wait_seconds=1782 pending=no
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=15_Auto_Resume-20261116-v12 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=19.3125 age_ms=4302
+HEALTH uptime_ms=24322 free_heap=144268 min_heap=127680 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=190 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=available
+AUTO_RESUME saved_mode=off runtime_mode=off state=legacy_off wait_seconds=1777 pending=no
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=15_Auto_Resume-20261116-v12 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=19.3750 age_ms=4302
+HEALTH uptime_ms=29322 free_heap=144268 min_heap=127680 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=190 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=available
+AUTO_RESUME saved_mode=off runtime_mode=off state=legacy_off wait_seconds=1772 pending=no
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)
+STATUS version=15_Auto_Resume-20261116-v12 pwm=OFF phase=idle calibrated=yes WiFi=up Blynk=up DS18B20 rom=285DC2090003245F valid=yes C=19.3750 age_ms=4301
+HEALTH uptime_ms=34322 free_heap=144268 min_heap=127680 reset_reason=1
+TEMP_CONTROL mode=off preview_count=0 watching_low=no low_seconds=0 fired_episode=no alert_c10=180 alert_minutes=10 boost_c10=190 boost_minutes=5 press_count=4 cooldown_minutes=30 actual_auto=available
+AUTO_RESUME saved_mode=off runtime_mode=off state=legacy_off wait_seconds=1767 pending=no
+CALIBRATION_STATUS saved=yes release_us=1000 press_us=1200
+PWM_READBACK gpio=25 commanded_us=0 hz=0 duty=0 (register only)

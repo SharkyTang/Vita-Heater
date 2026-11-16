@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-16",
+  "version": "15_Auto_Resume-20261116-v12",
+  "uploaded": true,
+  "flash_hash_verified": true,
+  "host_tests_passed": true,
+  "esp32_compile_passed": true,
+  "compiled_source_inputs_match": true,
+  "initial_migration_baseline": {
+    "runtime_mode": "off",
+    "saved_mode": "off",
+    "resume_state": "legacy_off",
+    "pwm": "OFF",
+    "calibrated": true,
+    "release_us": 1000,
+    "press_us": 1200,
+    "boost_c10": 190,
+    "boost_minutes": 5,
+    "press_count": 4,
+    "cooldown_minutes": 30,
+    "alert_c10": 180,
+    "alert_minutes": 10,
+    "valid_temperature": true
+  },
+  "resume_acceptance": {
+    "first_save_user_confirmation": "已保存，显示已记住实际补按",
+    "cold_cycle_user_confirmation": "已自动恢复，参数正确，没有立即按动",
+    "before_power_cycle": {
+      "utc": "2026-11-16T09:11:42.228530+00:00",
+      "status": 200,
+      "values": {
+        "v2": 19.375,
+        "v3": "待命 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 58 秒 · 测量年龄 3 秒 · 重启恢复保护：正在确认时间与补按间隔 · 保存模式 on · 恢复等待 1743秒",
+        "v4": "3154F5D9989E8A42-1",
+        "v6": "{\"session\":\"\",\"request\":\"\",\"result\":\"idle\",\"completed_cycles\":0,\"total_cycles\":0}",
+        "v7": "1794820299"
+      }
+    },
+    "after_power_cycle": {
+      "utc": "2026-11-16T09:13:08.241198+00:00",
+      "status": 200,
+      "values": {
+        "v2": 19.25,
+        "v3": "待命 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 13 秒 · 测量年龄 3 秒 · 重启恢复保护：正在确认时间与补按间隔 · 保存模式 on · 恢复等待 1788秒",
+        "v4": "4FD8111748429A1D-1",
+        "v6": "{\"session\":\"\",\"request\":\"\",\"result\":\"idle\",\"completed_cycles\":0,\"total_cycles\":0}",
+        "v7": "1794820384"
+      }
+    },
+    "boot_id_changed": true,
+    "post_cycle_last_observation": {
+      "utc": "2026-11-16T09:14:49.522906+00:00",
+      "status": 200,
+      "values": {
+        "v2": 19.25,
+        "v3": "待命 · 保存位置 1000/1200μs · 启动：上电类复位 · 上报时运行 13 秒 · 测量年龄 3 秒 · 重启恢复保护：正在确认时间与补按间隔 · 保存模式 on · 恢复等待 1788秒",
+        "v4": "4FD8111748429A1D-1",
+        "v6": "{\"session\":\"\",\"request\":\"\",\"result\":\"idle\",\"completed_cycles\":0,\"total_cycles\":0}",
+        "v7": "1794820384"
+      }
+    },
+    "mode_restored_on_without_manual_reenable": true,
+    "settings_confirmed_by_user_ap_page": {
+      "boost_c10": 190,
+      "boost_minutes": 5,
+      "press_count": 4,
+      "cooldown_minutes": 30,
+      "alert_c10": 180,
+      "alert_minutes": 10
+    },
+    "numeric_fields_directly_read_after_cold_cycle_by_root": false,
+    "post_cycle_idle_zero_cycles": true,
+    "user_confirmed_no_immediate_motion": true
+  },
+  "root_actuation_requests_sent": 0,
+  "root_remote_settings_writes": 0,
+  "long_term_reliability_verified": false,
+  "updated_utc": "2026-11-16T09:16:40.200159+00:00",
+  "last_saved_mode": "on",
+  "current_power": "Anker USB long cable",
+  "monitors_closed": true,
+  "hardware_automatic_four_cycles_repeated_in_v12": false,
+  "existing_v11_automatic_four_cycle_field_acceptance_retained": true,
+  "persistent_cooldown_logic_host_tests_passed": true,
+  "real_cooldown_journal_after_new_v12_actuation_field_test": false,
+  "scope_note": "This field test verifies a saved On mode and unchanged user parameters survive a user-performed cold power cycle. It does not repeat the prior mechanical test or wait 35 minutes for a new automatic trigger."
+}

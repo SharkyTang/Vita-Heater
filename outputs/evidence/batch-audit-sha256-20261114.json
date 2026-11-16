@@ -1,0 +1,13 @@
+{
+  "README.md": "e9d600e7a5371c35bdb882a0a9fd1d2393ef5589b97259dd358685890cdb3e43",
+  "outputs/README.md": "de61cdbe25382f817d0769f5e53ded18ee7cba22f70fd3a6fecceadcd9676cbe",
+  "outputs/docs/四次连按功能说明.md": "c32d90997fadd0e5c4dcd96bef19aa8c0f3cdcdbc64b5d48bc723e1914efff8b",
+  "outputs/docs/实现与测试边界.md": "a7125347f17767f9d110157c506a8494c0e1bfed6f286f796daf5b93c3a95d76",
+  "outputs/docs/四次连按排查与空载验收-20261114.md": "9e7106f412f82b302a8bb1fb667f9573c6bc305f2f24cf5145d7750159afa716",
+  "outputs/evidence/batch-acceptance-20261114.json": "ff05acf9cbde15c5b35dff266086e73844e496bc3f29f5f27697ea4eec3bec4b",
+  "outputs/evidence/batch-mac-baseline-20261114.txt": "4f44249f3918630f12757cd25f7e22511ce747f316843426e7868deab119b649",
+  "outputs/evidence/batch-mac-cloud-20261114.json": "5c5c4364c60c9edec5afefcd1dc67b510f5fea19e99f65e1e933c61615495262",
+  "outputs/evidence/batch-anker-cloud-20261114.json": "d15783240404fe9e3c55ed7e6dd2489729bddde71e397dc16c7e011dd16b0949",
+  "outputs/evidence/batch-pwm-comparison-20261114.json": "29578a37860f62470734138dea721fd11c581951f414d99b1dc7f6e6cead4977",
+  "outputs/evidence/batch-pwm-writes-20261114.csv": "d476d3d7d73fd74d1420b656c10cff21c0a753a845991f0c9abb1aa9f4937fea"
+}
